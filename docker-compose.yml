@@ -1,0 +1,28 @@
+# Folio in production, from the published image. No source checkout needed:
+#   curl -O https://raw.githubusercontent.com/EinsLucaaa/folio/main/docker-compose.yml
+#   docker compose up -d
+#   docker compose logs app        # prints the setup code
+# Then open http://localhost:3000. With no settings, Folio shows a setup wizard for the repository, sync and address.
+#
+# Settings can also come from a .env file next to this one (see .env.example); they override the wizard.
+# Pin a release with FOLIO_IMAGE_TAG (default: edge, which follows main; "latest" is the newest release).
+services:
+  app:
+    image: ghcr.io/einslucaaa/folio:${FOLIO_IMAGE_TAG:-edge}
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    volumes:
+      - folio_data:/app/data
+    env_file:
+      - path: .env
+        required: false
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:3000/api/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 20s
+
+volumes:
+  folio_data:
