@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Keep in sync with the `dark: true` themes in src/lib/themes.ts (a test checks it). */
+@custom-variant dark (&:is(:where([data-theme="graphite"]) *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-brand: var(--brand);
+  --color-toolbar: var(--toolbar);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* The default accent. A site or a section overrides it with --site-accent on an .accent-scope element. */
+    --brand: #818cf8;
+    --ring: color-mix(in oklab, var(--brand) 60%, transparent);
+    /* Code colours follow the theme and the accent: keywords take the accent, comments recede. */
+    --shiki-foreground: var(--foreground);
+    --shiki-token-keyword: var(--brand);
+    --shiki-token-string: color-mix(in oklab, var(--foreground) 78%, var(--brand));
+    --shiki-token-string-expression: color-mix(in oklab, var(--foreground) 78%, var(--brand));
+    --shiki-token-comment: color-mix(in oklab, var(--muted-foreground) 80%, transparent);
+    --shiki-token-function: var(--foreground);
+    --shiki-token-constant: color-mix(in oklab, var(--brand) 70%, var(--foreground));
+    --shiki-token-parameter: var(--foreground);
+    --shiki-token-punctuation: var(--muted-foreground);
+    --shiki-token-link: var(--brand);
+  }
+  [data-theme="graphite"] { --brand: #818cf8; }
+  [data-theme="paper"] { --brand: #4f46e5; }
+
+  /* Dark themes use the accent as given; the light theme darkens it so it stays readable on paper. */
+  .accent-scope { --brand: var(--site-accent); --ring: color-mix(in oklab, var(--brand) 60%, transparent); }
+  [data-theme="paper"] .accent-scope { --brand: color-mix(in oklab, var(--site-accent) 72%, #000); }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-brand/30;
+  }
+}
+
+@layer components {
+  kbd {
+    font-family: var(--font-geist-mono), ui-monospace, monospace;
+    font-size: 0.6875rem;
+    opacity: 0.7;
+  }
+
+  /* One hairline instead of a shadow: cards stay flat in every theme. */
+  .surface-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2xl);
+  }
+
+  /* ----- Markdown ----- */
+  .prose-folio { font-size: 15.5px; line-height: 1.75; overflow-wrap: anywhere; }
+  .prose-folio > :first-child { margin-top: 0; }
+  .prose-folio p, .prose-folio ul, .prose-folio ol, .prose-folio blockquote, .prose-folio figure, .prose-folio table, .prose-folio details { margin: 1.1em 0; }
+  .prose-folio h1 { font-size: 1.9rem; font-weight: 650; letter-spacing: -0.03em; line-height: 1.2; margin: 2rem 0 0.75rem; }
+  .prose-folio h2 { font-size: 1.4rem; font-weight: 640; letter-spacing: -0.025em; line-height: 1.3; margin: 2.6rem 0 0.8rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--border); }
+  .prose-folio h3 { font-size: 1.14rem; font-weight: 630; letter-spacing: -0.015em; line-height: 1.4; margin: 2rem 0 0.5rem; }
+  .prose-folio h4 { font-size: 1rem; font-weight: 630; margin: 1.6rem 0 0.4rem; }
+  .prose-folio h5, .prose-folio h6 { font-size: 0.9rem; font-weight: 630; margin: 1.4rem 0 0.4rem; color: var(--muted-foreground); }
+  .prose-folio :is(h1, h2, h3, h4, h5, h6) { position: relative; scroll-margin-top: 5rem; }
+  .prose-folio .heading-anchor { position: absolute; left: -1.1em; padding-right: 0.3em; color: var(--muted-foreground); text-decoration: none; opacity: 0; font-weight: 400; }
+  .prose-folio :is(h1, h2, h3, h4, h5, h6):hover .heading-anchor, .prose-folio .heading-anchor:focus-visible { opacity: 1; }
+  .prose-folio a:not(.heading-anchor) { color: var(--brand); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--brand) 40%, transparent); text-underline-offset: 3px; }
+  .prose-folio a:not(.heading-anchor):hover { text-decoration-color: currentColor; }
+  .prose-folio ul { list-style: disc; padding-left: 1.4em; }
+  .prose-folio ol { list-style: decimal; padding-left: 1.5em; }
+  .prose-folio li { margin: 0.35em 0; padding-left: 0.2em; }
+  .prose-folio li > :is(ul, ol) { margin: 0.3em 0; }
+  .prose-folio li::marker { color: var(--muted-foreground); }
+  .prose-folio ul.contains-task-list { list-style: none; padding-left: 0.2em; }
+  .prose-folio li.task-list-item input { margin-right: 0.55em; vertical-align: -1px; accent-color: var(--brand); }
+  .prose-folio hr { border: 0; border-top: 1px solid var(--border); margin: 2.2rem 0; }
+  .prose-folio blockquote { border-left: 2px solid var(--border); padding-left: 1rem; color: var(--muted-foreground); }
+  .prose-folio strong { font-weight: 620; }
+  .prose-folio :not(pre) > code { font-family: var(--font-geist-mono), ui-monospace, monospace; font-size: 0.86em; background: var(--muted); border: 1px solid var(--border); border-radius: 0.375rem; padding: 0.1em 0.38em; overflow-wrap: anywhere; }
+  .prose-folio kbd { border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 0.375rem; padding: 0.05em 0.4em; opacity: 1; background: var(--surface); }
+  .prose-folio img { max-width: 100%; height: auto; border-radius: 0.6rem; border: 1px solid var(--border); }
+  .prose-folio figure:not(.code-block) { text-align: center; }
+  .prose-folio figure:not(.code-block) img { margin: 0 auto; }
+  .prose-folio .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.9rem; margin: 1.4rem 0; }
+  .prose-folio .gallery figure { margin: 0; }
+  .prose-folio figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--muted-foreground); }
+  .prose-folio table { display: block; width: max-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.92em; line-height: 1.55; }
+  .prose-folio th, .prose-folio td { border: 1px solid var(--border); padding: 0.5rem 0.8rem; vertical-align: top; }
+  .prose-folio th { background: color-mix(in oklab, var(--muted) 70%, transparent); text-align: left; font-weight: 620; }
+  .prose-folio details { border: 1px solid var(--border); border-radius: 0.6rem; padding: 0.6rem 0.9rem; }
+  .prose-folio summary { cursor: pointer; font-weight: 600; }
+  .prose-folio section[data-footnotes] { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted-foreground); }
+  .prose-folio section[data-footnotes] h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; border: 0; margin: 0 0 0.5rem; padding: 0; }
+
+  /* Callouts */
+  .callout { --callout: var(--brand); margin: 1.3rem 0; border: 1px solid color-mix(in oklab, var(--callout) 30%, var(--border)); border-left: 3px solid var(--callout); background: color-mix(in oklab, var(--callout) 7%, transparent); border-radius: 0.6rem; padding: 0.75rem 1rem; }
+  .callout[data-callout="tip"] { --callout: #4ade80; }
+  .callout[data-callout="important"] { --callout: #c084fc; }
+  .callout[data-callout="warning"] { --callout: #fbbf24; }
+  .callout[data-callout="caution"] { --callout: #f87171; }
+  [data-theme="paper"] .callout[data-callout="tip"] { --callout: #15803d; }
+  [data-theme="paper"] .callout[data-callout="important"] { --callout: #7e22ce; }
+  [data-theme="paper"] .callout[data-callout="warning"] { --callout: #b45309; }
+  [data-theme="paper"] .callout[data-callout="caution"] { --callout: #b91c1c; }
+  .callout > :last-child { margin-bottom: 0; }
+  .callout p { margin: 0.5em 0; }
+  .callout-title { display: flex; align-items: center; gap: 0.45rem; font-weight: 620; font-size: 0.9rem; color: var(--callout); margin: 0 0 0.3rem !important; }
+  .callout-title svg { width: 1rem; height: 1rem; flex: none; }
+
+  /* Code */
+  .code-block { margin: 1.3rem 0; border: 1px solid var(--border); border-radius: 0.7rem; background: var(--surface); overflow: hidden; text-align: left; }
+  .code-title { display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid var(--border); background: var(--toolbar); padding: 0.45rem 0.9rem; font-family: var(--font-geist-mono), ui-monospace, monospace; font-size: 0.78rem; color: var(--muted-foreground); }
+  .code-block pre { margin: 0; overflow-x: auto; padding: 0.9rem 0; font-family: var(--font-geist-mono), ui-monospace, monospace; font-size: 13px; line-height: 1.65; tab-size: 2; }
+  .code-block code { display: block; width: max-content; min-width: 100%; background: none; border: 0; padding: 0; font-size: inherit; }
+  .code-line { display: block; padding: 0 3rem 0 1rem; white-space: pre; min-height: 1.65em; }
+  .code-block[data-numbers] .code-line::before { counter-increment: line; content: counter(line); display: inline-block; width: 2.2ch; margin-right: 1.4ch; text-align: right; color: var(--muted-foreground); opacity: 0.6; }
+  .code-block[data-numbers] code { counter-reset: line; }
+  .code-line[data-highlighted] { background: color-mix(in oklab, var(--brand) 12%, transparent); box-shadow: inset 2px 0 0 var(--brand); }
+  .code-copy { position: absolute; top: 0.5rem; right: 0.5rem; }
+  .code-tabs [role="tablist"] { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--border); background: var(--toolbar); padding: 0.35rem 0.5rem 0; overflow-x: auto; }
+  .code-tabs .code-block { margin: 0; border: 0; border-radius: 0; }
+  .code-tabs { margin: 1.3rem 0; border: 1px solid var(--border); border-radius: 0.7rem; overflow: hidden; background: var(--surface); }
+}
+
+@media print {
+  :root, [data-theme] { --background: #fff; --foreground: #111; --muted-foreground: #444; --border: #ccc; --surface: #fff; --muted: #f3f3f3; --toolbar: #f8f8f8; --brand: #1d4ed8; color-scheme: light; }
+  .no-print, header[data-site-header], aside, footer[data-site-footer], nav[data-pager], nav[data-toc], nav[data-breadcrumbs] { display: none !important; }
+  body { background: #fff; }
+  main, article { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  .prose-folio { font-size: 11pt; line-height: 1.55; }
+  .prose-folio a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; color: #555; word-break: break-all; }
+  .prose-folio h2, .prose-folio h3 { break-after: avoid; }
+  .prose-folio pre, .prose-folio table, .prose-folio figure, .callout { break-inside: avoid; }
+  .code-block pre { white-space: pre-wrap; overflow: visible; }
+  .code-line { white-space: pre-wrap; padding: 0 0.5rem; }
+  .code-block code { width: auto; }
+  .code-copy { display: none !important; }
+  .code-tabs [role="tablist"] { display: none; }
+  .code-tabs [role="tabpanel"][hidden] { display: block !important; }
+}

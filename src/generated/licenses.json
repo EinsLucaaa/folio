@@ -1,0 +1,3913 @@
+{
+ "total": 484,
+ "groups": [
+  {
+   "name": "@base-ui/react",
+   "version": "1.8.0",
+   "license": "MIT",
+   "author": "MUI Team",
+   "url": "https://github.com/mui/base-ui",
+   "description": "Base UI is a library of headless ('unstyled') React components and low-level hooks. You gain complete control over your app's CSS and accessibility features.",
+   "deps": [
+    {
+     "name": "@babel/runtime",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "babel's modular runtime helpers"
+    },
+    {
+     "name": "@base-ui/utils",
+     "version": "0.4.0",
+     "license": "MIT",
+     "author": "MUI Team",
+     "url": "https://github.com/mui/base-ui",
+     "description": "A collection of React utility functions for Base UI."
+    },
+    {
+     "name": "@floating-ui/core",
+     "version": "1.8.0",
+     "license": "MIT",
+     "author": "atomiks",
+     "url": "https://github.com/floating-ui/floating-ui",
+     "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more"
+    },
+    {
+     "name": "@floating-ui/dom",
+     "version": "1.8.0",
+     "license": "MIT",
+     "author": "atomiks",
+     "url": "https://github.com/floating-ui/floating-ui",
+     "description": "Floating UI for the web"
+    },
+    {
+     "name": "@floating-ui/react-dom",
+     "version": "2.1.9",
+     "license": "MIT",
+     "author": "atomiks",
+     "url": "https://github.com/floating-ui/floating-ui",
+     "description": "Floating UI for React DOM"
+    },
+    {
+     "name": "@floating-ui/utils",
+     "version": "0.2.12",
+     "license": "MIT",
+     "author": "atomiks",
+     "url": "https://github.com/floating-ui/floating-ui",
+     "description": "Utilities for Floating UI"
+    },
+    {
+     "name": "reselect",
+     "version": "5.3.0",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/reduxjs/reselect",
+     "description": "Selectors for Redux."
+    },
+    {
+     "name": "use-sync-external-store",
+     "version": "1.7.0",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/react/react",
+     "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks."
+    }
+   ]
+  },
+  {
+   "name": "@shikijs/langs",
+   "version": "4.4.3",
+   "license": "MIT",
+   "author": "Anthony Fu",
+   "url": "https://github.com/shikijs/shiki",
+   "description": "TextMate grammars for Shiki in ESM",
+   "deps": [
+    {
+     "name": "@shikijs/types",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Anthony Fu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "Type definitions for Shiki"
+    },
+    {
+     "name": "@shikijs/vscode-textmate",
+     "version": "10.0.2",
+     "license": "MIT",
+     "author": "Microsoft Corporation",
+     "url": "https://github.com/shikijs/vscode-textmate",
+     "description": "Shiki's fork of `vscode-textmate`"
+    },
+    {
+     "name": "@types/hast",
+     "version": "3.0.5",
+     "license": "MIT",
+     "author": "lukeggchapman",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for hast"
+    },
+    {
+     "name": "@types/unist",
+     "version": "3.0.3",
+     "license": "MIT",
+     "author": "bizen241",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for unist"
+    }
+   ]
+  },
+  {
+   "name": "better-auth",
+   "version": "1.7.6",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/better-auth/better-auth",
+   "description": "The most comprehensive authentication framework for TypeScript.",
+   "deps": [
+    {
+     "name": "@better-auth/core",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "The most comprehensive authentication framework for TypeScript."
+    },
+    {
+     "name": "@better-auth/drizzle-adapter",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Drizzle adapter for Better Auth"
+    },
+    {
+     "name": "@better-auth/kysely-adapter",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Kysely adapter for Better Auth"
+    },
+    {
+     "name": "@better-auth/memory-adapter",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Memory adapter for Better Auth"
+    },
+    {
+     "name": "@better-auth/mongo-adapter",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Mongo adapter for Better Auth"
+    },
+    {
+     "name": "@better-auth/prisma-adapter",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Prisma adapter for Better Auth"
+    },
+    {
+     "name": "@better-auth/telemetry",
+     "version": "1.7.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-auth",
+     "description": "Telemetry package for Better Auth"
+    },
+    {
+     "name": "@better-auth/utils",
+     "version": "0.4.2",
+     "license": "MIT",
+     "author": "Bereket Engida",
+     "url": "https://github.com/better-auth/utils",
+     "description": "A collection of utilities for better-auth"
+    },
+    {
+     "name": "@better-auth/utils",
+     "version": "0.5.0",
+     "license": "MIT",
+     "author": "Bereket Engida",
+     "url": "https://github.com/better-auth/utils",
+     "description": "A collection of utilities for better-auth"
+    },
+    {
+     "name": "@better-fetch/fetch",
+     "version": "1.3.2",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-fetch",
+     "description": null
+    },
+    {
+     "name": "@noble/ciphers",
+     "version": "2.4.0",
+     "license": "MIT",
+     "author": "Paul Miller",
+     "url": "https://github.com/paulmillr/noble-ciphers",
+     "description": "Audited & minimal JS implementation of Salsa20, ChaCha and AES"
+    },
+    {
+     "name": "@noble/hashes",
+     "version": "2.4.0",
+     "license": "MIT",
+     "author": "Paul Miller",
+     "url": "https://github.com/paulmillr/noble-hashes",
+     "description": "Audited & minimal 0-dependency JS implementation of SHA, RIPEMD, BLAKE, HMAC, HKDF, PBKDF & Scrypt"
+    },
+    {
+     "name": "@opentelemetry/semantic-conventions",
+     "version": "1.43.0",
+     "license": "Apache-2.0",
+     "author": "OpenTelemetry Authors",
+     "url": "https://github.com/open-telemetry/opentelemetry-js",
+     "description": "OpenTelemetry semantic conventions"
+    },
+    {
+     "name": "@standard-schema/spec",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Colin McDonnell",
+     "url": "https://github.com/standard-schema/standard-schema",
+     "description": "A family of specs for interoperable TypeScript"
+    },
+    {
+     "name": "better-call",
+     "version": "1.4.0",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/better-auth/better-call",
+     "description": null
+    },
+    {
+     "name": "defu",
+     "version": "6.1.7",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/unjs/defu",
+     "description": "Recursively assign default properties. Lightweight and Fast!"
+    },
+    {
+     "name": "jose",
+     "version": "6.2.12",
+     "license": "MIT",
+     "author": "Filip Skokan",
+     "url": "https://github.com/panva/jose",
+     "description": "JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes"
+    },
+    {
+     "name": "kysely",
+     "version": "0.29.6",
+     "license": "MIT",
+     "author": "Sami Koskimäki",
+     "url": "https://github.com/kysely-org/kysely",
+     "description": "Type safe SQL query builder"
+    },
+    {
+     "name": "nanostores",
+     "version": "1.5.4",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/nanostores/nanostores",
+     "description": "A tiny (351 bytes) state manager for React/Preact/Vue/Svelte with many atomic tree-shakable stores"
+    },
+    {
+     "name": "rou3",
+     "version": "0.9.2",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/h3js/rou3",
+     "description": "Lightweight and fast router for JavaScript."
+    },
+    {
+     "name": "set-cookie-parser",
+     "version": "3.1.2",
+     "license": "MIT",
+     "author": "Nathan Friedly",
+     "url": "https://github.com/nfriedly/set-cookie-parser",
+     "description": "Parses set-cookie headers into objects"
+    },
+    {
+     "name": "zod",
+     "version": "4.6.5",
+     "license": "MIT",
+     "author": "Colin McDonnell",
+     "url": "https://github.com/colinhacks/zod",
+     "description": "TypeScript-first schema declaration and validation library with static type inference"
+    }
+   ]
+  },
+  {
+   "name": "class-variance-authority",
+   "version": "0.7.1",
+   "license": "Apache-2.0",
+   "author": "Joe Bell",
+   "url": "https://github.com/joe-bell/cva",
+   "description": "Class Variance Authority 🧬",
+   "deps": [
+    {
+     "name": "clsx",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Luke Edwards",
+     "url": "https://github.com/lukeed/clsx",
+     "description": "A tiny (239B) utility for constructing className strings conditionally."
+    }
+   ]
+  },
+  {
+   "name": "cn",
+   "version": "0.4.0",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/shadcn-ui/cn",
+   "description": "Fast, small, compiled class-name merging for Tailwind CSS. Drop-in replacement for clsx + tailwind-merge.",
+   "deps": []
+  },
+  {
+   "name": "github-slugger",
+   "version": "2.0.0",
+   "license": "ISC",
+   "author": "Dan Flettre",
+   "url": "https://github.com/Flet/github-slugger",
+   "description": "Generate a slug just like GitHub does for markdown headings.",
+   "deps": []
+  },
+  {
+   "name": "hast-util-sanitize",
+   "version": "5.0.2",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/syntax-tree/hast-util-sanitize",
+   "description": "hast utility to sanitize nodes",
+   "deps": [
+    {
+     "name": "@ungap/structured-clone",
+     "version": "1.4.0",
+     "license": "ISC",
+     "author": "Andrea Giammarchi",
+     "url": "https://github.com/ungap/structured-clone",
+     "description": "A structuredClone polyfill"
+    },
+    {
+     "name": "unist-util-position",
+     "version": "5.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/unist-util-position",
+     "description": "unist utility to get the position of a node"
+    }
+   ]
+  },
+  {
+   "name": "hast-util-to-jsx-runtime",
+   "version": "2.3.6",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/syntax-tree/hast-util-to-jsx-runtime",
+   "description": "hast utility to transform to preact, react, solid, svelte, vue, etc",
+   "deps": [
+    {
+     "name": "@types/debug",
+     "version": "4.1.13",
+     "license": "MIT",
+     "author": "Seon-Wook Park",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for debug"
+    },
+    {
+     "name": "@types/estree",
+     "version": "1.0.9",
+     "license": "MIT",
+     "author": "RReverser",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for estree"
+    },
+    {
+     "name": "@types/estree-jsx",
+     "version": "1.0.5",
+     "license": "MIT",
+     "author": "Tony Ross",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for estree-jsx"
+    },
+    {
+     "name": "@types/mdast",
+     "version": "4.0.4",
+     "license": "MIT",
+     "author": "Christian Murphy",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for mdast"
+    },
+    {
+     "name": "@types/ms",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Zhiyuan Wang",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for ms"
+    },
+    {
+     "name": "@types/unist",
+     "version": "2.0.11",
+     "license": "MIT",
+     "author": "bizen241",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for unist"
+    },
+    {
+     "name": "ccount",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/ccount",
+     "description": "Count how often a character (or substring) is used in a string"
+    },
+    {
+     "name": "character-entities",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/character-entities",
+     "description": "Map of named character references"
+    },
+    {
+     "name": "character-entities-html4",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/character-entities-html4",
+     "description": "Map of named character references from HTML 4"
+    },
+    {
+     "name": "character-entities-legacy",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/character-entities-legacy",
+     "description": "List of legacy HTML named character references that don’t need a trailing semicolon"
+    },
+    {
+     "name": "character-reference-invalid",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/character-reference-invalid",
+     "description": "Map of invalid numeric character references to their replacements, according to HTML"
+    },
+    {
+     "name": "comma-separated-tokens",
+     "version": "2.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/comma-separated-tokens",
+     "description": "Parse and stringify comma-separated tokens"
+    },
+    {
+     "name": "debug",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Josh Junon",
+     "url": "https://github.com/debug-js/debug",
+     "description": "Lightweight debugging utility for Node.js and the browser"
+    },
+    {
+     "name": "decode-named-character-reference",
+     "version": "1.3.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/decode-named-character-reference",
+     "description": "Decode named character references"
+    },
+    {
+     "name": "dequal",
+     "version": "2.0.3",
+     "license": "MIT",
+     "author": "Luke Edwards",
+     "url": "https://github.com/lukeed/dequal",
+     "description": "A tiny (304B to 489B) utility for check for deep equality"
+    },
+    {
+     "name": "devlop",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/devlop",
+     "description": "Do things in development and nothing otherwise"
+    },
+    {
+     "name": "estree-util-is-identifier-name",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/estree-util-is-identifier-name",
+     "description": "Check if something can be an ecmascript (javascript) identifier name"
+    },
+    {
+     "name": "hast-util-whitespace",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/hast-util-whitespace",
+     "description": "hast utility to check if a node is inter-element whitespace"
+    },
+    {
+     "name": "inline-style-parser",
+     "version": "0.2.7",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/remarkablemark/inline-style-parser",
+     "description": "An inline style parser."
+    },
+    {
+     "name": "is-alphabetical",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/is-alphabetical",
+     "description": "Check if a character is alphabetical"
+    },
+    {
+     "name": "is-alphanumerical",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/is-alphanumerical",
+     "description": "Check if a character is alphanumerical"
+    },
+    {
+     "name": "is-decimal",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/is-decimal",
+     "description": "Check if a character is decimal"
+    },
+    {
+     "name": "is-hexadecimal",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/is-hexadecimal",
+     "description": "Check if a character is hexadecimal"
+    },
+    {
+     "name": "longest-streak",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/longest-streak",
+     "description": "Count the longest repeating streak of a substring"
+    },
+    {
+     "name": "mdast-util-from-markdown",
+     "version": "2.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-from-markdown",
+     "description": "mdast utility to parse markdown"
+    },
+    {
+     "name": "mdast-util-mdx-expression",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-mdx-expression",
+     "description": "mdast extension to parse and serialize MDX (or MDX.js) expressions"
+    },
+    {
+     "name": "mdast-util-mdx-jsx",
+     "version": "3.2.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-mdx-jsx",
+     "description": "mdast extension to parse and serialize MDX or MDX.js JSX"
+    },
+    {
+     "name": "mdast-util-mdxjs-esm",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-mdxjs-esm",
+     "description": "mdast extension to parse and serialize MDX.js ESM (import/exports)"
+    },
+    {
+     "name": "mdast-util-phrasing",
+     "version": "4.1.0",
+     "license": "MIT",
+     "author": "Victor Felder",
+     "url": "https://github.com/syntax-tree/mdast-util-phrasing",
+     "description": "mdast utility to check if a node is phrasing content"
+    },
+    {
+     "name": "mdast-util-to-markdown",
+     "version": "2.1.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-to-markdown",
+     "description": "mdast utility to serialize markdown"
+    },
+    {
+     "name": "mdast-util-to-string",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-to-string",
+     "description": "mdast utility to get the plain text content of a node"
+    },
+    {
+     "name": "micromark",
+     "version": "4.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark",
+     "description": "small commonmark compliant markdown parser with positional info and concrete tokens"
+    },
+    {
+     "name": "micromark-core-commonmark",
+     "version": "2.0.4",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-core-commonmark",
+     "description": "The CommonMark markdown constructs"
+    },
+    {
+     "name": "micromark-factory-destination",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-factory-destination",
+     "description": "micromark factory to parse destinations (found in resources, definitions)"
+    },
+    {
+     "name": "micromark-factory-label",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-factory-label",
+     "description": "micromark factory to parse labels (found in media, definitions)"
+    },
+    {
+     "name": "micromark-factory-space",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-factory-space",
+     "description": "micromark factory to parse markdown space (found in lots of places)"
+    },
+    {
+     "name": "micromark-factory-title",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-factory-title",
+     "description": "micromark factory to parse markdown titles (found in resources, definitions)"
+    },
+    {
+     "name": "micromark-factory-whitespace",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-factory-whitespace",
+     "description": "micromark factory to parse markdown whitespace (found in lots of places)"
+    },
+    {
+     "name": "micromark-util-character",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-character",
+     "description": "micromark utility to handle character codes"
+    },
+    {
+     "name": "micromark-util-chunked",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-chunked",
+     "description": "micromark utility to splice and push with giant arrays"
+    },
+    {
+     "name": "micromark-util-classify-character",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-classify-character",
+     "description": "micromark utility to classify whether a character is whitespace or punctuation"
+    },
+    {
+     "name": "micromark-util-combine-extensions",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-combine-extensions",
+     "description": "micromark utility to combine syntax or html extensions"
+    },
+    {
+     "name": "micromark-util-decode-numeric-character-reference",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-decode-numeric-character-reference",
+     "description": "micromark utility to decode numeric character references"
+    },
+    {
+     "name": "micromark-util-decode-string",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-decode-string",
+     "description": "micromark utility to decode markdown strings"
+    },
+    {
+     "name": "micromark-util-edit-map",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-edit-map",
+     "description": "micromark utility to batch changes to lists of events"
+    },
+    {
+     "name": "micromark-util-encode",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-encode",
+     "description": "micromark utility to encode dangerous html characters"
+    },
+    {
+     "name": "micromark-util-html-tag-name",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-html-tag-name",
+     "description": "micromark utility with list of html tag names"
+    },
+    {
+     "name": "micromark-util-normalize-identifier",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-normalize-identifier",
+     "description": "micromark utility normalize identifiers (as found in references, definitions)"
+    },
+    {
+     "name": "micromark-util-resolve-all",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-resolve-all",
+     "description": "micromark utility to resolve subtokens"
+    },
+    {
+     "name": "micromark-util-sanitize-uri",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-sanitize-uri",
+     "description": "micromark utility to sanitize urls"
+    },
+    {
+     "name": "micromark-util-subtokenize",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-subtokenize",
+     "description": "micromark utility to tokenize subtokens"
+    },
+    {
+     "name": "micromark-util-symbol",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-symbol",
+     "description": "micromark utility with symbols"
+    },
+    {
+     "name": "micromark-util-types",
+     "version": "2.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark/tree/main/packages/micromark-util-types",
+     "description": "micromark utility with a couple of typescript types"
+    },
+    {
+     "name": "ms",
+     "version": "2.1.3",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/vercel/ms",
+     "description": "Tiny millisecond conversion utility"
+    },
+    {
+     "name": "parse-entities",
+     "version": "4.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/parse-entities",
+     "description": "Parse HTML character references"
+    },
+    {
+     "name": "property-information",
+     "version": "7.2.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/property-information",
+     "description": "Info on the properties and attributes of the web platform"
+    },
+    {
+     "name": "space-separated-tokens",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/space-separated-tokens",
+     "description": "Parse and stringify space separated tokens"
+    },
+    {
+     "name": "stringify-entities",
+     "version": "4.0.4",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/stringify-entities",
+     "description": "Serialize (encode) HTML character references"
+    },
+    {
+     "name": "style-to-js",
+     "version": "1.1.21",
+     "license": "MIT",
+     "author": "Mark",
+     "url": "https://github.com/remarkablemark/style-to-js",
+     "description": "Parses CSS inline style to JavaScript object (camelCased)."
+    },
+    {
+     "name": "style-to-object",
+     "version": "1.0.14",
+     "license": "MIT",
+     "author": "Mark",
+     "url": "https://github.com/remarkablemark/style-to-object",
+     "description": "Parse CSS inline style to JavaScript object."
+    },
+    {
+     "name": "unist-util-is",
+     "version": "6.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/unist-util-is",
+     "description": "unist utility to check if a node passes a test"
+    },
+    {
+     "name": "unist-util-stringify-position",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/unist-util-stringify-position",
+     "description": "unist utility to serialize a node, position, or point as a human readable location"
+    },
+    {
+     "name": "unist-util-visit",
+     "version": "5.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/unist-util-visit",
+     "description": "unist utility to visit nodes"
+    },
+    {
+     "name": "unist-util-visit-parents",
+     "version": "6.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/unist-util-visit-parents",
+     "description": "unist utility to recursively walk over nodes, with ancestral information"
+    },
+    {
+     "name": "vfile-message",
+     "version": "4.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/vfile/vfile-message",
+     "description": "vfile utility to create a virtual message"
+    },
+    {
+     "name": "zwitch",
+     "version": "2.0.4",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/zwitch",
+     "description": "Handle values based on a property"
+    }
+   ]
+  },
+  {
+   "name": "hast-util-to-string",
+   "version": "3.0.1",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/rehypejs/rehype-minify/tree/main/packages/hast-util-to-string",
+   "description": "hast utility to get the plain-text value of a node",
+   "deps": []
+  },
+  {
+   "name": "lucide-react",
+   "version": "1.48.0",
+   "license": "ISC",
+   "author": "Eric Fennis",
+   "url": "https://github.com/lucide-icons/lucide",
+   "description": "A Lucide icon library package for React applications.",
+   "deps": []
+  },
+  {
+   "name": "motion",
+   "version": "13.4.4",
+   "license": "MIT",
+   "author": "Matt Perry",
+   "url": "https://github.com/motiondivision/motion",
+   "description": "An animation library for JavaScript and React.",
+   "deps": [
+    {
+     "name": "framer-motion",
+     "version": "13.4.4",
+     "license": "MIT",
+     "author": "Matt Perry",
+     "url": "https://github.com/motiondivision/motion/",
+     "description": "A simple and powerful JavaScript animation library"
+    },
+    {
+     "name": "motion-dom",
+     "version": "13.4.4",
+     "license": "MIT",
+     "author": "Matt Perry",
+     "url": "https://github.com/motiondivision/motion",
+     "description": null
+    },
+    {
+     "name": "motion-utils",
+     "version": "13.3.0",
+     "license": "MIT",
+     "author": "Matt Perry",
+     "url": "https://github.com/motiondivision/motion",
+     "description": null
+    },
+    {
+     "name": "tslib",
+     "version": "2.8.1",
+     "license": "0BSD",
+     "author": "Microsoft Corp.",
+     "url": "https://github.com/Microsoft/tslib",
+     "description": "Runtime library for TypeScript helper functions"
+    }
+   ]
+  },
+  {
+   "name": "next",
+   "version": "16.3.6",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/vercel/next.js",
+   "description": "The React Framework",
+   "deps": [
+    {
+     "name": "@img/colour",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/lovell/colour",
+     "description": "The ESM-only 'color' package made compatible for use with CommonJS runtimes"
+    },
+    {
+     "name": "@img/sharp-darwin-arm64",
+     "version": "0.35.4",
+     "license": "Apache-2.0",
+     "author": "Lovell Fuller",
+     "url": "https://github.com/lovell/sharp",
+     "description": "Prebuilt sharp for use with macOS 64-bit ARM"
+    },
+    {
+     "name": "@img/sharp-libvips-darwin-arm64",
+     "version": "1.3.3",
+     "license": "LGPL-3.0-or-later",
+     "author": "Lovell Fuller",
+     "url": "https://github.com/lovell/sharp-libvips",
+     "description": "Prebuilt libvips and dependencies for use with sharp on macOS 64-bit ARM"
+    },
+    {
+     "name": "@next/env",
+     "version": "16.3.6",
+     "license": "MIT",
+     "author": "Next.js Team",
+     "url": "https://github.com/vercel/next.js",
+     "description": "Next.js dotenv file loading"
+    },
+    {
+     "name": "@next/swc-darwin-arm64",
+     "version": "16.3.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/vercel/next.js",
+     "description": null
+    },
+    {
+     "name": "@swc/helpers",
+     "version": "0.5.23",
+     "license": "Apache-2.0",
+     "author": "강동윤",
+     "url": "https://github.com/swc-project/swc",
+     "description": "External helpers for the swc project."
+    },
+    {
+     "name": "baseline-browser-mapping",
+     "version": "2.11.26",
+     "license": "Apache-2.0",
+     "author": null,
+     "url": "https://github.com/web-platform-dx/baseline-browser-mapping",
+     "description": "A library for obtaining browser versions with their maximum supported Baseline feature set and Widely Available status."
+    },
+    {
+     "name": "caniuse-lite",
+     "version": "1.0.30001812",
+     "license": "CC-BY-4.0",
+     "author": "Ben Briggs",
+     "url": "https://github.com/browserslist/caniuse-lite",
+     "description": "A smaller version of caniuse-db, with only the essentials!"
+    },
+    {
+     "name": "client-only",
+     "version": "0.0.1",
+     "license": "MIT",
+     "author": null,
+     "url": "https://reactjs.org/",
+     "description": "This is a marker package to indicate that a module can only be used in Client Components."
+    },
+    {
+     "name": "detect-libc",
+     "version": "2.1.2",
+     "license": "Apache-2.0",
+     "author": "Lovell Fuller",
+     "url": "https://github.com/lovell/detect-libc",
+     "description": "Node.js module to detect the C standard library (libc) implementation family and version"
+    },
+    {
+     "name": "nanoid",
+     "version": "3.3.19",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/ai/nanoid",
+     "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator"
+    },
+    {
+     "name": "picocolors",
+     "version": "1.1.1",
+     "license": "ISC",
+     "author": "Alexey Raspopov",
+     "url": "https://github.com/alexeyraspopov/picocolors",
+     "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors"
+    },
+    {
+     "name": "postcss",
+     "version": "8.5.23",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/postcss/postcss",
+     "description": "Tool for transforming styles with JS plugins"
+    },
+    {
+     "name": "semver",
+     "version": "7.8.5",
+     "license": "ISC",
+     "author": "GitHub Inc.",
+     "url": "https://github.com/npm/node-semver",
+     "description": "The semantic version parser used by npm."
+    },
+    {
+     "name": "sharp",
+     "version": "0.35.4",
+     "license": "Apache-2.0",
+     "author": "Lovell Fuller",
+     "url": "https://github.com/lovell/sharp",
+     "description": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images"
+    },
+    {
+     "name": "source-map-js",
+     "version": "1.2.1",
+     "license": "BSD-3-Clause",
+     "author": "Valentin 7rulnik Semirulnik",
+     "url": "https://github.com/7rulnik/source-map-js",
+     "description": "Generates and consumes source maps"
+    },
+    {
+     "name": "styled-jsx",
+     "version": "5.1.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/vercel/styled-jsx",
+     "description": "Full CSS support for JSX without compromises"
+    }
+   ]
+  },
+  {
+   "name": "next-themes",
+   "version": "0.4.6",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/pacocoursey/next-themes",
+   "description": null,
+   "deps": []
+  },
+  {
+   "name": "react",
+   "version": "19.2.8",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/react/react",
+   "description": "React is a JavaScript library for building user interfaces.",
+   "deps": []
+  },
+  {
+   "name": "react-dom",
+   "version": "19.2.8",
+   "license": "MIT",
+   "author": null,
+   "url": "https://github.com/react/react",
+   "description": "React package for working with the DOM.",
+   "deps": [
+    {
+     "name": "scheduler",
+     "version": "0.27.0",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/facebook/react",
+     "description": "Cooperative scheduler for the browser environment."
+    }
+   ]
+  },
+  {
+   "name": "rehype-sanitize",
+   "version": "6.0.0",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/rehypejs/rehype-sanitize",
+   "description": "rehype plugin to sanitize HTML",
+   "deps": []
+  },
+  {
+   "name": "remark-gfm",
+   "version": "4.0.1",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/remarkjs/remark-gfm",
+   "description": "remark plugin to support GFM (autolink literals, footnotes, strikethrough, tables, tasklists)",
+   "deps": [
+    {
+     "name": "bail",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/bail",
+     "description": "Throw a given error"
+    },
+    {
+     "name": "escape-string-regexp",
+     "version": "5.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/escape-string-regexp",
+     "description": "Escape RegExp special characters"
+    },
+    {
+     "name": "extend",
+     "version": "3.0.2",
+     "license": "MIT",
+     "author": "Stefan Thomas",
+     "url": "https://github.com/justmoon/node-extend",
+     "description": "Port of jQuery.extend for node.js and the browser"
+    },
+    {
+     "name": "is-plain-obj",
+     "version": "4.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-plain-obj",
+     "description": "Check if a value is a plain object"
+    },
+    {
+     "name": "markdown-table",
+     "version": "3.0.4",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/markdown-table",
+     "description": "Generate a markdown (GFM) table"
+    },
+    {
+     "name": "mdast-util-find-and-replace",
+     "version": "3.0.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-find-and-replace",
+     "description": "mdast utility to find and replace text in a tree"
+    },
+    {
+     "name": "mdast-util-gfm",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm",
+     "description": "mdast extension to parse and serialize GFM (GitHub Flavored Markdown)"
+    },
+    {
+     "name": "mdast-util-gfm-autolink-literal",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm-autolink-literal",
+     "description": "mdast extension to parse and serialize GFM autolink literals"
+    },
+    {
+     "name": "mdast-util-gfm-footnote",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm-footnote",
+     "description": "mdast extension to parse and serialize GFM footnotes"
+    },
+    {
+     "name": "mdast-util-gfm-strikethrough",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm-strikethrough",
+     "description": "mdast extension to parse and serialize GFM strikethrough"
+    },
+    {
+     "name": "mdast-util-gfm-table",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm-table",
+     "description": "mdast extension to parse and serialize GFM tables"
+    },
+    {
+     "name": "mdast-util-gfm-task-list-item",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-gfm-task-list-item",
+     "description": "mdast extension to parse and serialize GFM task list items"
+    },
+    {
+     "name": "micromark-extension-gfm",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm",
+     "description": "micromark extension to support GFM (GitHub Flavored Markdown)"
+    },
+    {
+     "name": "micromark-extension-gfm-autolink-literal",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-autolink-literal",
+     "description": "micromark extension to support GFM autolink literals"
+    },
+    {
+     "name": "micromark-extension-gfm-footnote",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-footnote",
+     "description": "micromark extension to support GFM footnotes"
+    },
+    {
+     "name": "micromark-extension-gfm-strikethrough",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-strikethrough",
+     "description": "micromark extension to support GFM strikethrough"
+    },
+    {
+     "name": "micromark-extension-gfm-table",
+     "version": "2.1.2",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-table",
+     "description": "micromark extension to support GFM tables"
+    },
+    {
+     "name": "micromark-extension-gfm-tagfilter",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-tagfilter",
+     "description": "micromark extension to support GFM tagfilter"
+    },
+    {
+     "name": "micromark-extension-gfm-task-list-item",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/micromark/micromark-extension-gfm-task-list-item",
+     "description": "micromark extension to support GFM task list items"
+    },
+    {
+     "name": "remark-parse",
+     "version": "11.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/remarkjs/remark/tree/main/packages/remark-parse",
+     "description": "remark plugin to add support for parsing markdown input"
+    },
+    {
+     "name": "remark-stringify",
+     "version": "11.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/remarkjs/remark/tree/main/packages/remark-stringify",
+     "description": "remark plugin to add support for serializing markdown"
+    },
+    {
+     "name": "trough",
+     "version": "2.2.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/trough",
+     "description": "`trough` is middleware"
+    },
+    {
+     "name": "unified",
+     "version": "11.0.5",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/unifiedjs/unified",
+     "description": "parse, inspect, transform, and serialize content through syntax trees"
+    },
+    {
+     "name": "vfile",
+     "version": "6.0.3",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/vfile/vfile",
+     "description": "Virtual file format for text processing"
+    }
+   ]
+  },
+  {
+   "name": "remark-rehype",
+   "version": "11.1.2",
+   "license": "MIT",
+   "author": "Titus Wormer",
+   "url": "https://github.com/remarkjs/remark-rehype",
+   "description": "remark plugin that turns markdown into HTML to support rehype",
+   "deps": [
+    {
+     "name": "mdast-util-to-hast",
+     "version": "13.2.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/mdast-util-to-hast",
+     "description": "mdast utility to transform to hast"
+    },
+    {
+     "name": "trim-lines",
+     "version": "3.0.1",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/trim-lines",
+     "description": "Remove spaces and tabs around line-breaks"
+    }
+   ]
+  },
+  {
+   "name": "shadcn",
+   "version": "4.21.0",
+   "license": "MIT",
+   "author": "shadcn",
+   "url": "https://github.com/shadcn-ui/ui",
+   "description": "Add components to your apps.",
+   "deps": [
+    {
+     "name": "@babel/code-frame",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Generate errors that contain a code frame that point to source locations."
+    },
+    {
+     "name": "@babel/compat-data",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "The compat-data to determine required Babel plugins"
+    },
+    {
+     "name": "@babel/core",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Babel compiler core."
+    },
+    {
+     "name": "@babel/generator",
+     "version": "7.29.8",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Turns an AST into code."
+    },
+    {
+     "name": "@babel/helper-annotate-as-pure",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper function to annotate paths and nodes with #__PURE__ comment"
+    },
+    {
+     "name": "@babel/helper-compilation-targets",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper functions on Babel compilation targets"
+    },
+    {
+     "name": "@babel/helper-create-class-features-plugin",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Compile class public and private fields, private methods and decorators to ES6"
+    },
+    {
+     "name": "@babel/helper-globals",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "A collection of JavaScript globals for Babel internal usage"
+    },
+    {
+     "name": "@babel/helper-member-expression-to-functions",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper function to replace certain member expressions with function calls"
+    },
+    {
+     "name": "@babel/helper-module-imports",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Babel helper functions for inserting module loads"
+    },
+    {
+     "name": "@babel/helper-module-transforms",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Babel helper functions for implementing ES6 module transformations"
+    },
+    {
+     "name": "@babel/helper-optimise-call-expression",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper function to optimise call expression"
+    },
+    {
+     "name": "@babel/helper-plugin-utils",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "General utilities for plugins to use"
+    },
+    {
+     "name": "@babel/helper-replace-supers",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper function to replace supers"
+    },
+    {
+     "name": "@babel/helper-skip-transparent-expression-wrappers",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Helper which skips types and parentheses"
+    },
+    {
+     "name": "@babel/helper-string-parser",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "A utility package to parse strings"
+    },
+    {
+     "name": "@babel/helper-validator-identifier",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Validate identifier/keywords name"
+    },
+    {
+     "name": "@babel/helper-validator-option",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Validate plugin/preset options"
+    },
+    {
+     "name": "@babel/helpers",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Collection of helper functions used by Babel transforms."
+    },
+    {
+     "name": "@babel/parser",
+     "version": "7.29.9",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "A JavaScript parser"
+    },
+    {
+     "name": "@babel/plugin-syntax-jsx",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Allow parsing of jsx"
+    },
+    {
+     "name": "@babel/plugin-syntax-typescript",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Allow parsing of TypeScript syntax"
+    },
+    {
+     "name": "@babel/plugin-transform-modules-commonjs",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "This plugin transforms ES2015 modules to CommonJS"
+    },
+    {
+     "name": "@babel/plugin-transform-typescript",
+     "version": "7.29.9",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Transform TypeScript into ES.next"
+    },
+    {
+     "name": "@babel/preset-typescript",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Babel preset for TypeScript."
+    },
+    {
+     "name": "@babel/template",
+     "version": "7.29.7",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Generate an AST from a string template."
+    },
+    {
+     "name": "@babel/traverse",
+     "version": "7.29.8",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "The Babel Traverse module maintains the overall tree state, and is responsible for replacing, removing, and adding nodes"
+    },
+    {
+     "name": "@babel/types",
+     "version": "7.29.8",
+     "license": "MIT",
+     "author": "The Babel Team",
+     "url": "https://github.com/babel/babel",
+     "description": "Babel Types is a Lodash-esque utility library for AST nodes"
+    },
+    {
+     "name": "@dotenvx/dotenvx",
+     "version": "1.75.1",
+     "license": "BSD-3-Clause",
+     "author": "@motdotla",
+     "url": "https://github.com/dotenvx/dotenvx",
+     "description": "a secure dotenv–from the creator of `dotenv`"
+    },
+    {
+     "name": "@dotenvx/primitives",
+     "version": "0.8.0",
+     "license": "BSD-3-Clause",
+     "author": "@motdotla",
+     "url": "https://github.com/dotenvx/dotenvx",
+     "description": "a secure dotenv–from the creator of `dotenv`"
+    },
+    {
+     "name": "@hono/node-server",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Yusuke Wada",
+     "url": "https://github.com/honojs/node-server",
+     "description": "Node.js Adapter for Hono"
+    },
+    {
+     "name": "@jridgewell/gen-mapping",
+     "version": "0.3.13",
+     "license": "MIT",
+     "author": "Justin Ridgewell",
+     "url": "https://github.com/jridgewell/sourcemaps",
+     "description": "Generate source maps"
+    },
+    {
+     "name": "@jridgewell/remapping",
+     "version": "2.3.5",
+     "license": "MIT",
+     "author": "Justin Ridgewell",
+     "url": "https://github.com/jridgewell/sourcemaps",
+     "description": "Remap sequential sourcemaps through transformations to point at the original source code"
+    },
+    {
+     "name": "@jridgewell/resolve-uri",
+     "version": "3.1.2",
+     "license": "MIT",
+     "author": "Justin Ridgewell",
+     "url": "https://github.com/jridgewell/resolve-uri",
+     "description": "Resolve a URI relative to an optional base URI"
+    },
+    {
+     "name": "@jridgewell/sourcemap-codec",
+     "version": "1.6.0",
+     "license": "MIT",
+     "author": "Justin Ridgewell",
+     "url": "https://github.com/jridgewell/sourcemaps",
+     "description": "Encode/decode sourcemap mappings"
+    },
+    {
+     "name": "@jridgewell/trace-mapping",
+     "version": "0.3.31",
+     "license": "MIT",
+     "author": "Justin Ridgewell",
+     "url": "https://github.com/jridgewell/sourcemaps",
+     "description": "Trace the original position through a source map"
+    },
+    {
+     "name": "@modelcontextprotocol/sdk",
+     "version": "1.30.1",
+     "license": "MIT",
+     "author": "Anthropic, PBC",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+     "description": "Model Context Protocol implementation for TypeScript"
+    },
+    {
+     "name": "@nodelib/fs.scandir",
+     "version": "2.1.5",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/nodelib/nodelib/tree/master/packages/fs/fs.scandir",
+     "description": "List files and directories inside the specified directory"
+    },
+    {
+     "name": "@nodelib/fs.stat",
+     "version": "2.0.5",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/nodelib/nodelib/tree/master/packages/fs/fs.stat",
+     "description": "Get the status of a file with some features"
+    },
+    {
+     "name": "@nodelib/fs.walk",
+     "version": "1.2.8",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/nodelib/nodelib/tree/master/packages/fs/fs.walk",
+     "description": "A library for efficiently walking a directory recursively"
+    },
+    {
+     "name": "@sec-ant/readable-stream",
+     "version": "0.4.1",
+     "license": "MIT",
+     "author": "Ze-Zheng Wu",
+     "url": "https://github.com/Sec-ant/readable-stream",
+     "description": "A tiny, zero-dependency yet spec-compliant asynchronous iterator polyfill/ponyfill for ReadableStreams."
+    },
+    {
+     "name": "@sindresorhus/merge-streams",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/merge-streams",
+     "description": "Merge multiple streams into a unified stream"
+    },
+    {
+     "name": "@ts-morph/common",
+     "version": "0.27.0",
+     "license": "MIT",
+     "author": "David Sherret",
+     "url": "https://github.com/dsherret/ts-morph",
+     "description": "Common functionality for ts-morph packages."
+    },
+    {
+     "name": "@types/validate-npm-package-name",
+     "version": "4.0.2",
+     "license": "MIT",
+     "author": "Florian Keller",
+     "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+     "description": "TypeScript definitions for validate-npm-package-name"
+    },
+    {
+     "name": "accepts",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/accepts",
+     "description": "Higher-level content negotiation"
+    },
+    {
+     "name": "ajv",
+     "version": "8.20.0",
+     "license": "MIT",
+     "author": "Evgeny Poberezkin",
+     "url": "https://github.com/ajv-validator/ajv",
+     "description": "Another JSON Schema Validator"
+    },
+    {
+     "name": "ajv-formats",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Evgeny Poberezkin",
+     "url": "https://github.com/ajv-validator/ajv-formats",
+     "description": "Format validation for Ajv v7+"
+    },
+    {
+     "name": "ajv-formats",
+     "version": "3.0.1",
+     "license": "MIT",
+     "author": "Evgeny Poberezkin",
+     "url": "https://github.com/ajv-validator/ajv-formats",
+     "description": "Format validation for Ajv v7+"
+    },
+    {
+     "name": "ansi-colors",
+     "version": "4.1.3",
+     "license": "MIT",
+     "author": "Brian Woodward",
+     "url": "https://github.com/doowb/ansi-colors",
+     "description": "Easily add ANSI colors to your text and symbols in the terminal. A faster drop-in replacement for chalk, kleur and turbocolor (without the dependencies and rendering bugs)."
+    },
+    {
+     "name": "ansi-regex",
+     "version": "5.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/chalk/ansi-regex",
+     "description": "Regular expression for matching ANSI escape codes"
+    },
+    {
+     "name": "ansi-regex",
+     "version": "6.3.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/chalk/ansi-regex",
+     "description": "Regular expression for matching ANSI escape codes"
+    },
+    {
+     "name": "argparse",
+     "version": "2.0.1",
+     "license": "Python-2.0",
+     "author": null,
+     "url": "https://github.com/nodeca/argparse",
+     "description": "CLI arguments parser. Native port of python's argparse."
+    },
+    {
+     "name": "ast-types",
+     "version": "0.16.3",
+     "license": "MIT",
+     "author": "Ben Newman",
+     "url": "https://github.com/benjamn/ast-types",
+     "description": "Esprima-compatible implementation of the Mozilla JS Parser API"
+    },
+    {
+     "name": "atomically",
+     "version": "1.7.0",
+     "license": "MIT",
+     "author": "Fabio Spampinato",
+     "url": "https://github.com/fabiospampinato/atomically",
+     "description": "Read and write files atomically and reliably."
+    },
+    {
+     "name": "balanced-match",
+     "version": "4.0.4",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/juliangruber/balanced-match",
+     "description": "Match balanced character pairs, like \"{\" and \"}\""
+    },
+    {
+     "name": "body-parser",
+     "version": "2.3.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/expressjs/body-parser",
+     "description": "Node.js body parsing middleware"
+    },
+    {
+     "name": "brace-expansion",
+     "version": "5.0.12",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/juliangruber/brace-expansion",
+     "description": "Brace expansion as known from sh/bash"
+    },
+    {
+     "name": "braces",
+     "version": "3.0.3",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/braces",
+     "description": "Bash-like brace expansion, implemented in JavaScript. Safer than other brace expansion libs, with complete support for the Bash 4.3 braces specification, without sacrificing speed."
+    },
+    {
+     "name": "browserslist",
+     "version": "4.29.1",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/browserslist/browserslist",
+     "description": "Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-env-preset"
+    },
+    {
+     "name": "bundle-name",
+     "version": "4.1.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/bundle-name",
+     "description": "Get bundle name from a bundle identifier (macOS): `com.apple.Safari` → `Safari`"
+    },
+    {
+     "name": "bytes",
+     "version": "3.1.2",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/visionmedia/bytes.js",
+     "description": "Utility to parse a string bytes to bytes and vice-versa"
+    },
+    {
+     "name": "call-bind-apply-helpers",
+     "version": "1.0.2",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/call-bind-apply-helpers",
+     "description": "Helper functions around Function call/apply/bind, for use in `call-bind`"
+    },
+    {
+     "name": "call-bound",
+     "version": "1.0.4",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/call-bound",
+     "description": "Robust call-bound JavaScript intrinsics, using `call-bind` and `get-intrinsic`."
+    },
+    {
+     "name": "callsites",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/callsites",
+     "description": "Get callsites from the V8 stack trace API"
+    },
+    {
+     "name": "chalk",
+     "version": "5.6.2",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/chalk/chalk",
+     "description": "Terminal string styling done right"
+    },
+    {
+     "name": "cli-cursor",
+     "version": "5.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/cli-cursor",
+     "description": "Toggle the CLI cursor"
+    },
+    {
+     "name": "cli-spinners",
+     "version": "2.9.2",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/cli-spinners",
+     "description": "Spinners for use in the terminal"
+    },
+    {
+     "name": "cn",
+     "version": "0.2.6",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/shadcn-ui/cn",
+     "description": "Fast, small, compiled class-name merging for Tailwind CSS. Drop-in replacement for clsx + tailwind-merge."
+    },
+    {
+     "name": "code-block-writer",
+     "version": "13.0.3",
+     "license": "MIT",
+     "author": "David Sherret",
+     "url": "https://github.com/dsherret/code-block-writer",
+     "description": "A simple code writer that assists with formatting and visualizing blocks of code."
+    },
+    {
+     "name": "commander",
+     "version": "11.1.0",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/tj/commander.js",
+     "description": "the complete solution for node.js command-line programs"
+    },
+    {
+     "name": "commander",
+     "version": "14.0.3",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/tj/commander.js",
+     "description": "the complete solution for node.js command-line programs"
+    },
+    {
+     "name": "conf",
+     "version": "10.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/conf",
+     "description": "Simple config handling for your app or module"
+    },
+    {
+     "name": "content-disposition",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/content-disposition",
+     "description": "Create and parse Content-Disposition header"
+    },
+    {
+     "name": "content-type",
+     "version": "1.0.5",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/content-type",
+     "description": "Create and parse HTTP Content-Type header"
+    },
+    {
+     "name": "content-type",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/content-type",
+     "description": "Create and parse HTTP Content-Type header"
+    },
+    {
+     "name": "convert-source-map",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Thorsten Lorenz",
+     "url": "https://github.com/thlorenz/convert-source-map",
+     "description": "Converts a source-map from/to  different formats and allows adding/changing properties."
+    },
+    {
+     "name": "cookie",
+     "version": "0.7.2",
+     "license": "MIT",
+     "author": "Roman Shtylman",
+     "url": "https://github.com/jshttp/cookie",
+     "description": "HTTP server cookie parsing and serialization"
+    },
+    {
+     "name": "cookie-signature",
+     "version": "1.2.2",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/visionmedia/node-cookie-signature",
+     "description": "Sign and unsign cookies"
+    },
+    {
+     "name": "cors",
+     "version": "2.8.6",
+     "license": "MIT",
+     "author": "Troy Goode",
+     "url": "https://github.com/expressjs/cors",
+     "description": "Node.js CORS middleware"
+    },
+    {
+     "name": "cosmiconfig",
+     "version": "9.0.2",
+     "license": "MIT",
+     "author": "Daniel Fischer",
+     "url": "https://github.com/cosmiconfig/cosmiconfig",
+     "description": "Find and load configuration from a package.json property, rc file, TypeScript module, and more!"
+    },
+    {
+     "name": "cross-spawn",
+     "version": "7.0.6",
+     "license": "MIT",
+     "author": "André Cruz",
+     "url": "https://github.com/moxystudio/node-cross-spawn",
+     "description": "Cross platform child_process#spawn and child_process#spawnSync"
+    },
+    {
+     "name": "cssesc",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Mathias Bynens",
+     "url": "https://github.com/mathiasbynens/cssesc",
+     "description": "A JavaScript library for escaping CSS strings and identifiers while generating the shortest possible ASCII-only output."
+    },
+    {
+     "name": "debounce-fn",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/debounce-fn",
+     "description": "Debounce a function"
+    },
+    {
+     "name": "dedent",
+     "version": "1.7.2",
+     "license": "MIT",
+     "author": "Desmond Brand",
+     "url": "https://github.com/dmnd/dedent",
+     "description": "A string tag that strips indentation from multi-line strings. ⬅️"
+    },
+    {
+     "name": "deepmerge",
+     "version": "4.3.1",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/TehShrike/deepmerge",
+     "description": "A library for deep (recursive) merging of Javascript objects"
+    },
+    {
+     "name": "default-browser",
+     "version": "5.5.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/default-browser",
+     "description": "Get the default browser"
+    },
+    {
+     "name": "default-browser-id",
+     "version": "5.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/default-browser-id",
+     "description": "Get the bundle identifier of the default browser (macOS). Example: com.apple.Safari"
+    },
+    {
+     "name": "define-lazy-prop",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/define-lazy-prop",
+     "description": "Define a lazily evaluated property on an object"
+    },
+    {
+     "name": "define-lazy-prop",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/define-lazy-prop",
+     "description": "Define a lazily evaluated property on an object"
+    },
+    {
+     "name": "depd",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/dougwilson/nodejs-depd",
+     "description": "Deprecate all the things"
+    },
+    {
+     "name": "diff",
+     "version": "8.0.4",
+     "license": "BSD-3-Clause",
+     "author": "Kevin Decker",
+     "url": "https://github.com/kpdecker/jsdiff",
+     "description": "A JavaScript text diff implementation."
+    },
+    {
+     "name": "dot-prop",
+     "version": "6.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/dot-prop",
+     "description": "Get, set, or delete a property from a nested object using a dot path"
+    },
+    {
+     "name": "dotenv",
+     "version": "17.4.2",
+     "license": "BSD-2-Clause",
+     "author": null,
+     "url": "https://github.com/motdotla/dotenv",
+     "description": "Loads environment variables from .env file"
+    },
+    {
+     "name": "dunder-proto",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/es-shims/dunder-proto",
+     "description": "If available, the `Object.prototype.__proto__` accessor and mutator, call-bound"
+    },
+    {
+     "name": "ee-first",
+     "version": "1.1.1",
+     "license": "MIT",
+     "author": "Jonathan Ong",
+     "url": "https://github.com/jonathanong/ee-first",
+     "description": "return the first event in a set of ee/event pairs"
+    },
+    {
+     "name": "electron-to-chromium",
+     "version": "1.5.439",
+     "license": "ISC",
+     "author": "Kilian Valkhof",
+     "url": "https://github.com/Kilian/electron-to-chromium",
+     "description": "Provides a list of electron-to-chromium version mappings"
+    },
+    {
+     "name": "emoji-regex",
+     "version": "10.6.0",
+     "license": "MIT",
+     "author": "Mathias Bynens",
+     "url": "https://github.com/mathiasbynens/emoji-regex",
+     "description": "A regular expression to match all Emoji-only symbols as per the Unicode Standard."
+    },
+    {
+     "name": "encodeurl",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/pillarjs/encodeurl",
+     "description": "Encode a URL to a percent-encoded form, excluding already-encoded sequences"
+    },
+    {
+     "name": "enquirer",
+     "version": "2.4.1",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/enquirer/enquirer",
+     "description": "Stylish, intuitive and user-friendly prompt system. Fast and lightweight enough for small projects, powerful and extensible enough for the most advanced use cases."
+    },
+    {
+     "name": "env-paths",
+     "version": "2.2.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/env-paths",
+     "description": "Get paths for storing things like data, config, cache, etc"
+    },
+    {
+     "name": "error-ex",
+     "version": "1.3.4",
+     "license": "MIT",
+     "author": "Josh Junon",
+     "url": "https://github.com/qix-/node-error-ex",
+     "description": "Easy error subclassing and stack customization"
+    },
+    {
+     "name": "es-define-property",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/es-define-property",
+     "description": "`Object.defineProperty`, but not IE 8's broken one."
+    },
+    {
+     "name": "es-errors",
+     "version": "1.3.0",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/es-errors",
+     "description": "A simple cache for a few of the JS Error constructors."
+    },
+    {
+     "name": "es-object-atoms",
+     "version": "1.1.2",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/es-object-atoms",
+     "description": "ES Object-related atoms: Object, ToObject, RequireObjectCoercible"
+    },
+    {
+     "name": "escalade",
+     "version": "3.2.0",
+     "license": "MIT",
+     "author": "Luke Edwards",
+     "url": "https://github.com/lukeed/escalade",
+     "description": "A tiny (183B to 210B) and fast utility to ascend parent directories"
+    },
+    {
+     "name": "escape-html",
+     "version": "1.0.3",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/component/escape-html",
+     "description": "Escape string for use in HTML"
+    },
+    {
+     "name": "esprima",
+     "version": "4.0.1",
+     "license": "BSD-2-Clause",
+     "author": "Ariya Hidayat",
+     "url": "https://github.com/jquery/esprima",
+     "description": "ECMAScript parsing infrastructure for multipurpose analysis"
+    },
+    {
+     "name": "etag",
+     "version": "1.8.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/etag",
+     "description": "Create simple HTTP ETags"
+    },
+    {
+     "name": "eventsource",
+     "version": "3.0.7",
+     "license": "MIT",
+     "author": "Espen Hovlandsdal",
+     "url": "https://git@github.com/EventSource/eventsource",
+     "description": "WhatWG/W3C compliant EventSource client for Node.js and browsers"
+    },
+    {
+     "name": "eventsource-parser",
+     "version": "3.1.1",
+     "license": "MIT",
+     "author": "Espen Hovlandsdal",
+     "url": "https://github.com/rexxars/eventsource-parser",
+     "description": "Streaming, source-agnostic EventSource/Server-Sent Events parser"
+    },
+    {
+     "name": "execa",
+     "version": "5.1.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/execa",
+     "description": "Process execution for humans"
+    },
+    {
+     "name": "execa",
+     "version": "9.6.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/execa",
+     "description": "Process execution for humans"
+    },
+    {
+     "name": "express",
+     "version": "5.2.1",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/expressjs/express",
+     "description": "Fast, unopinionated, minimalist web framework"
+    },
+    {
+     "name": "express-rate-limit",
+     "version": "8.7.0",
+     "license": "MIT",
+     "author": "Nathan Friedly",
+     "url": "https://github.com/express-rate-limit/express-rate-limit",
+     "description": "Basic IP rate-limiting middleware for Express. Use to limit repeated requests to public APIs and/or endpoints such as password reset."
+    },
+    {
+     "name": "fast-deep-equal",
+     "version": "3.1.3",
+     "license": "MIT",
+     "author": "Evgeny Poberezkin",
+     "url": "https://github.com/epoberezkin/fast-deep-equal",
+     "description": "Fast deep equal"
+    },
+    {
+     "name": "fast-glob",
+     "version": "3.3.3",
+     "license": "MIT",
+     "author": "Denis Malinochkin",
+     "url": "https://github.com/mrmlnc/fast-glob",
+     "description": "It's a very fast and efficient glob library for Node.js"
+    },
+    {
+     "name": "fast-uri",
+     "version": "3.1.8",
+     "license": "BSD-3-Clause",
+     "author": "Vincent Le Goff",
+     "url": "https://github.com/fastify/fast-uri",
+     "description": "Dependency-free RFC 3986 URI toolbox"
+    },
+    {
+     "name": "fastq",
+     "version": "1.20.3",
+     "license": "ISC",
+     "author": "Matteo Collina",
+     "url": "https://github.com/mcollina/fastq",
+     "description": "Fast, in memory work queue"
+    },
+    {
+     "name": "fdir",
+     "version": "6.5.0",
+     "license": "MIT",
+     "author": "thecodrr",
+     "url": "https://github.com/thecodrr/fdir",
+     "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s"
+    },
+    {
+     "name": "figures",
+     "version": "6.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/figures",
+     "description": "Unicode symbols with fallbacks for older terminals"
+    },
+    {
+     "name": "fill-range",
+     "version": "7.1.1",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/jonschlinkert/fill-range",
+     "description": "Fill in a range of numbers or letters, optionally passing an increment or `step` to use, or create a regex-compatible range with `options.toRegex`"
+    },
+    {
+     "name": "finalhandler",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/pillarjs/finalhandler",
+     "description": "Node.js final http responder"
+    },
+    {
+     "name": "find-up",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/find-up",
+     "description": "Find a file or directory by walking up parent directories"
+    },
+    {
+     "name": "forwarded",
+     "version": "0.2.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/forwarded",
+     "description": "Parse HTTP X-Forwarded-For header"
+    },
+    {
+     "name": "fresh",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/jshttp/fresh",
+     "description": "HTTP response freshness testing"
+    },
+    {
+     "name": "fs-extra",
+     "version": "11.4.1",
+     "license": "MIT",
+     "author": "JP Richardson",
+     "url": "https://github.com/jprichardson/node-fs-extra",
+     "description": "fs-extra contains methods that aren't included in the vanilla Node.js fs package. Such as recursive mkdir, copy, and remove."
+    },
+    {
+     "name": "function-bind",
+     "version": "1.1.2",
+     "license": "MIT",
+     "author": "Raynos",
+     "url": "https://github.com/Raynos/function-bind",
+     "description": "Implementation of Function.prototype.bind"
+    },
+    {
+     "name": "fuzzysort",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "farzher",
+     "url": "https://github.com/farzher/fuzzysort",
+     "description": "Fast SublimeText-like fuzzy search for JavaScript"
+    },
+    {
+     "name": "gensync",
+     "version": "1.0.0-beta.2",
+     "license": "MIT",
+     "author": "Logan Smyth",
+     "url": "https://github.com/loganfsmyth/gensync",
+     "description": "Allows users to use generators in order to write common functions that can be both sync or async."
+    },
+    {
+     "name": "get-east-asian-width",
+     "version": "1.7.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/get-east-asian-width",
+     "description": "Determine the East Asian Width of a Unicode character"
+    },
+    {
+     "name": "get-intrinsic",
+     "version": "1.3.0",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/get-intrinsic",
+     "description": "Get and robustly cache all JS language-level intrinsics at first require time"
+    },
+    {
+     "name": "get-own-enumerable-keys",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/get-own-enumerable-keys",
+     "description": "Like `Object.keys()` but also includes symbols"
+    },
+    {
+     "name": "get-proto",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/get-proto",
+     "description": "Robustly get the [[Prototype]] of an object"
+    },
+    {
+     "name": "get-stream",
+     "version": "6.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/get-stream",
+     "description": "Get a stream as a string, buffer, or array"
+    },
+    {
+     "name": "get-stream",
+     "version": "9.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/get-stream",
+     "description": "Get a stream as a string, Buffer, ArrayBuffer or array"
+    },
+    {
+     "name": "glob-parent",
+     "version": "5.1.2",
+     "license": "ISC",
+     "author": "Gulp Team",
+     "url": "https://github.com/gulpjs/glob-parent",
+     "description": "Extract the non-magic parent path from a glob string."
+    },
+    {
+     "name": "gopd",
+     "version": "1.2.0",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/gopd",
+     "description": "`Object.getOwnPropertyDescriptor`, but accounts for IE's broken implementation."
+    },
+    {
+     "name": "graceful-fs",
+     "version": "4.2.11",
+     "license": "ISC",
+     "author": null,
+     "url": "https://github.com/isaacs/node-graceful-fs",
+     "description": "A drop-in replacement for fs, making various improvements."
+    },
+    {
+     "name": "has-symbols",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/inspect-js/has-symbols",
+     "description": "Determine if the JS environment has Symbol support. Supports spec, or shams."
+    },
+    {
+     "name": "hasown",
+     "version": "2.0.4",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/inspect-js/hasOwn",
+     "description": "A robust, ES3 compatible, \"has own property\" predicate."
+    },
+    {
+     "name": "hono",
+     "version": "4.13.9",
+     "license": "MIT",
+     "author": "Yusuke Wada",
+     "url": "https://github.com/honojs/hono",
+     "description": "Web framework built on Web Standards"
+    },
+    {
+     "name": "http-errors",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Jonathan Ong",
+     "url": "https://github.com/jshttp/http-errors",
+     "description": "Create HTTP error objects"
+    },
+    {
+     "name": "human-signals",
+     "version": "2.1.0",
+     "license": "Apache-2.0",
+     "author": "ehmicky",
+     "url": "https://github.com/ehmicky/human-signals",
+     "description": "Human-friendly process signals"
+    },
+    {
+     "name": "human-signals",
+     "version": "8.0.1",
+     "license": "Apache-2.0",
+     "author": "ehmicky",
+     "url": "https://github.com/ehmicky/human-signals",
+     "description": "Human-friendly process signals"
+    },
+    {
+     "name": "iconv-lite",
+     "version": "0.7.3",
+     "license": "MIT",
+     "author": "Alexander Shtuchkin",
+     "url": "https://github.com/pillarjs/iconv-lite",
+     "description": "Convert character encodings in pure javascript."
+    },
+    {
+     "name": "ignore",
+     "version": "5.3.2",
+     "license": "MIT",
+     "author": "kael",
+     "url": null,
+     "description": "Ignore is a manager and filter for .gitignore rules, the one used by eslint, gitbook and many others."
+    },
+    {
+     "name": "import-fresh",
+     "version": "3.3.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/import-fresh",
+     "description": "Import a module while bypassing the cache"
+    },
+    {
+     "name": "inherits",
+     "version": "2.0.4",
+     "license": "ISC",
+     "author": null,
+     "url": "https://github.com/isaacs/inherits",
+     "description": "Browser-friendly inheritance fully compatible with standard node.js inherits()"
+    },
+    {
+     "name": "ip-address",
+     "version": "10.7.2",
+     "license": "MIT",
+     "author": "Beau Gunderson",
+     "url": "https://github.com/beaugunderson/ip-address",
+     "description": "A library for parsing IPv4 and IPv6 IP addresses in node and the browser."
+    },
+    {
+     "name": "ipaddr.js",
+     "version": "1.9.1",
+     "license": "MIT",
+     "author": "whitequark",
+     "url": "https://github.com/whitequark/ipaddr.js",
+     "description": "A library for manipulating IPv4 and IPv6 addresses in JavaScript."
+    },
+    {
+     "name": "is-arrayish",
+     "version": "0.2.1",
+     "license": "MIT",
+     "author": "Qix",
+     "url": "https://github.com/qix-/node-is-arrayish",
+     "description": "Determines if an object can be used as an array"
+    },
+    {
+     "name": "is-docker",
+     "version": "2.2.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-docker",
+     "description": "Check if the process is running inside a Docker container"
+    },
+    {
+     "name": "is-docker",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-docker",
+     "description": "Check if the process is running inside a Docker container"
+    },
+    {
+     "name": "is-extglob",
+     "version": "2.1.1",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/jonschlinkert/is-extglob",
+     "description": "Returns true if a string has an extglob."
+    },
+    {
+     "name": "is-glob",
+     "version": "4.0.3",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/is-glob",
+     "description": "Returns `true` if the given string looks like a glob pattern or an extglob pattern. This makes it easy to create code that only uses external modules like node-glob when necessary, resulting in much faster code execution and initialization time, and a better user experience."
+    },
+    {
+     "name": "is-in-ssh",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-in-ssh",
+     "description": "Check if the process is running in an SSH session"
+    },
+    {
+     "name": "is-inside-container",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-inside-container",
+     "description": "Check if the process is running inside a container (Docker/Podman)"
+    },
+    {
+     "name": "is-interactive",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-interactive",
+     "description": "Check if stdout or stderr is interactive"
+    },
+    {
+     "name": "is-number",
+     "version": "7.0.0",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/jonschlinkert/is-number",
+     "description": "Returns true if a number or string value is a finite number. Useful for regex matches, parsing, user input, etc."
+    },
+    {
+     "name": "is-obj",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-obj",
+     "description": "Check if a value is an object"
+    },
+    {
+     "name": "is-obj",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-obj",
+     "description": "Check if a value is an object"
+    },
+    {
+     "name": "is-promise",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "ForbesLindesay",
+     "url": "https://github.com/then/is-promise",
+     "description": "Test whether an object looks like a promises-a+ promise"
+    },
+    {
+     "name": "is-regexp",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-regexp",
+     "description": "Check if a value is a regular expression"
+    },
+    {
+     "name": "is-stream",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-stream",
+     "description": "Check if something is a Node.js stream"
+    },
+    {
+     "name": "is-stream",
+     "version": "4.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-stream",
+     "description": "Check if something is a Node.js stream"
+    },
+    {
+     "name": "is-unicode-supported",
+     "version": "1.3.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-unicode-supported",
+     "description": "Detect whether the terminal supports Unicode"
+    },
+    {
+     "name": "is-unicode-supported",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-unicode-supported",
+     "description": "Detect whether the terminal supports Unicode"
+    },
+    {
+     "name": "is-wsl",
+     "version": "2.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-wsl",
+     "description": "Check if the process is running inside Windows Subsystem for Linux (Bash on Windows)"
+    },
+    {
+     "name": "is-wsl",
+     "version": "3.1.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/is-wsl",
+     "description": "Check if the process is running inside Windows Subsystem for Linux (Bash on Windows)"
+    },
+    {
+     "name": "isexe",
+     "version": "2.0.0",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/isexe",
+     "description": "Minimal module to check if a file is executable."
+    },
+    {
+     "name": "isexe",
+     "version": "3.1.5",
+     "license": "BlueOak-1.0.0",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/isexe",
+     "description": "Minimal module to check if a file is executable."
+    },
+    {
+     "name": "js-tokens",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Simon Lydell",
+     "url": "https://github.com/lydell/js-tokens",
+     "description": "A regex that tokenizes JavaScript."
+    },
+    {
+     "name": "js-yaml",
+     "version": "4.3.2",
+     "license": "MIT",
+     "author": "Vladimir Zapparov",
+     "url": "https://github.com/nodeca/js-yaml",
+     "description": "YAML 1.2 parser and serializer"
+    },
+    {
+     "name": "jsesc",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Mathias Bynens",
+     "url": "https://github.com/mathiasbynens/jsesc",
+     "description": "Given some data, jsesc returns the shortest possible stringified & ASCII-safe representation of that data."
+    },
+    {
+     "name": "json-parse-even-better-errors",
+     "version": "2.3.1",
+     "license": "MIT",
+     "author": "Kat Marchán",
+     "url": "https://github.com/npm/json-parse-even-better-errors",
+     "description": "JSON.parse with context information on error"
+    },
+    {
+     "name": "json-schema-traverse",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Evgeny Poberezkin",
+     "url": "https://github.com/epoberezkin/json-schema-traverse",
+     "description": "Traverse JSON Schema passing each schema object to callback"
+    },
+    {
+     "name": "json-schema-typed",
+     "version": "7.0.3",
+     "license": "BSD-2-Clause",
+     "author": "Austin Wright",
+     "url": "https://github.com/typeslick/json-schema-typed",
+     "description": "JSONSchema TypeScript definitions."
+    },
+    {
+     "name": "json-schema-typed",
+     "version": "8.0.2",
+     "license": "BSD-2-Clause",
+     "author": "Remy Rylan",
+     "url": "https://github.com/RemyRylan/json-schema-typed",
+     "description": "JSON Schema TypeScript definitions with complete inline documentation."
+    },
+    {
+     "name": "json5",
+     "version": "2.2.3",
+     "license": "MIT",
+     "author": "Aseem Kishore",
+     "url": "https://github.com/json5/json5",
+     "description": "JSON for Humans"
+    },
+    {
+     "name": "jsonfile",
+     "version": "6.2.1",
+     "license": "MIT",
+     "author": "JP Richardson",
+     "url": null,
+     "description": "Easily read/write JSON files."
+    },
+    {
+     "name": "kleur",
+     "version": "3.0.3",
+     "license": "MIT",
+     "author": "Luke Edwards",
+     "url": "https://github.com/lukeed/kleur",
+     "description": "The fastest Node.js library for formatting terminal text with ANSI colors~!"
+    },
+    {
+     "name": "kleur",
+     "version": "4.1.5",
+     "license": "MIT",
+     "author": "Luke Edwards",
+     "url": "https://github.com/lukeed/kleur",
+     "description": "The fastest Node.js library for formatting terminal text with ANSI colors~!"
+    },
+    {
+     "name": "lines-and-columns",
+     "version": "1.2.4",
+     "license": "MIT",
+     "author": "Brian Donovan",
+     "url": "https://github.com/eventualbuddha/lines-and-columns",
+     "description": "Maps lines and columns to character offsets and back."
+    },
+    {
+     "name": "locate-path",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/locate-path",
+     "description": "Get the first path that exists on disk of multiple paths"
+    },
+    {
+     "name": "log-symbols",
+     "version": "6.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/log-symbols",
+     "description": "Colored symbols for various log levels. Example: `✔︎ Success`"
+    },
+    {
+     "name": "lru-cache",
+     "version": "5.1.1",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/node-lru-cache",
+     "description": "A cache object that deletes the least-recently-used items."
+    },
+    {
+     "name": "math-intrinsics",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/es-shims/math-intrinsics",
+     "description": "ES Math-related intrinsics and helpers, robustly cached."
+    },
+    {
+     "name": "media-typer",
+     "version": "1.1.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/media-typer",
+     "description": "Simple RFC 6838 media type parser and formatter"
+    },
+    {
+     "name": "merge-descriptors",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Jonathan Ong",
+     "url": "https://github.com/sindresorhus/merge-descriptors",
+     "description": "Merge objects using their property descriptors"
+    },
+    {
+     "name": "merge-stream",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Stephen Sugden",
+     "url": "https://github.com/grncdr/merge-stream",
+     "description": "Create a stream that emits events from multiple other streams"
+    },
+    {
+     "name": "merge2",
+     "version": "1.4.1",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/teambition/merge2",
+     "description": "Merge multiple streams into one stream in sequence or parallel."
+    },
+    {
+     "name": "micromatch",
+     "version": "4.0.8",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/micromatch",
+     "description": "Glob matching for javascript/node.js. A replacement and faster alternative to minimatch and multimatch."
+    },
+    {
+     "name": "mime-db",
+     "version": "1.54.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/mime-db",
+     "description": "Media Type Database"
+    },
+    {
+     "name": "mime-types",
+     "version": "3.0.2",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/mime-types",
+     "description": "The ultimate javascript content-type utility."
+    },
+    {
+     "name": "mimic-fn",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/mimic-fn",
+     "description": "Make a function mimic another one"
+    },
+    {
+     "name": "mimic-fn",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/mimic-fn",
+     "description": "Make a function mimic another one"
+    },
+    {
+     "name": "mimic-function",
+     "version": "5.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/mimic-function",
+     "description": "Make a function mimic another one"
+    },
+    {
+     "name": "minimatch",
+     "version": "10.2.6",
+     "license": "BlueOak-1.0.0",
+     "author": "Isaac Z. Schlueter",
+     "url": null,
+     "description": "a glob matcher in javascript"
+    },
+    {
+     "name": "minimist",
+     "version": "1.2.8",
+     "license": "MIT",
+     "author": "James Halliday",
+     "url": "https://github.com/minimistjs/minimist",
+     "description": "parse argument options"
+    },
+    {
+     "name": "negotiator",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/negotiator",
+     "description": "HTTP content negotiation"
+    },
+    {
+     "name": "node-releases",
+     "version": "2.0.57",
+     "license": "MIT",
+     "author": "Sergey Rubanov",
+     "url": "https://github.com/chicoxyzzy/node-releases",
+     "description": "Node.js releases data"
+    },
+    {
+     "name": "npm-run-path",
+     "version": "4.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/npm-run-path",
+     "description": "Get your PATH prepended with locally installed binaries"
+    },
+    {
+     "name": "npm-run-path",
+     "version": "6.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/npm-run-path",
+     "description": "Get your PATH prepended with locally installed binaries"
+    },
+    {
+     "name": "object-assign",
+     "version": "4.1.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/object-assign",
+     "description": "ES2015 `Object.assign()` ponyfill"
+    },
+    {
+     "name": "object-inspect",
+     "version": "1.13.4",
+     "license": "MIT",
+     "author": "James Halliday",
+     "url": "https://github.com/inspect-js/object-inspect",
+     "description": "string representations of objects in node and the browser"
+    },
+    {
+     "name": "object-treeify",
+     "version": "1.1.33",
+     "license": "MIT",
+     "author": "Lukas Siemon",
+     "url": "https://github.com/blackflux/object-treeify",
+     "description": "Stringify Object as tree structure"
+    },
+    {
+     "name": "on-finished",
+     "version": "2.4.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/on-finished",
+     "description": "Execute a callback when a request closes, finishes, or errors"
+    },
+    {
+     "name": "once",
+     "version": "1.4.0",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/once",
+     "description": "Run a function exactly one time"
+    },
+    {
+     "name": "onetime",
+     "version": "5.1.2",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/onetime",
+     "description": "Ensure a function is only called once"
+    },
+    {
+     "name": "onetime",
+     "version": "7.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/onetime",
+     "description": "Ensure a function is only called once"
+    },
+    {
+     "name": "open",
+     "version": "11.0.4",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/open",
+     "description": "Open stuff like URLs, files, executables. Cross-platform."
+    },
+    {
+     "name": "open",
+     "version": "8.4.2",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/open",
+     "description": "Open stuff like URLs, files, executables. Cross-platform."
+    },
+    {
+     "name": "ora",
+     "version": "8.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/ora",
+     "description": "Elegant terminal spinner"
+    },
+    {
+     "name": "p-limit",
+     "version": "2.3.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/p-limit",
+     "description": "Run multiple promise-returning & async functions with limited concurrency"
+    },
+    {
+     "name": "p-locate",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/p-locate",
+     "description": "Get the first fulfilled promise that satisfies the provided testing function"
+    },
+    {
+     "name": "p-try",
+     "version": "2.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/p-try",
+     "description": "`Start a promise chain"
+    },
+    {
+     "name": "parent-module",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/parent-module",
+     "description": "Get the path of the parent module"
+    },
+    {
+     "name": "parse-json",
+     "version": "5.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/parse-json",
+     "description": "Parse JSON with more helpful errors"
+    },
+    {
+     "name": "parse-ms",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/parse-ms",
+     "description": "Parse milliseconds into an object"
+    },
+    {
+     "name": "parseurl",
+     "version": "1.3.3",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/pillarjs/parseurl",
+     "description": "parse a url with memoization"
+    },
+    {
+     "name": "path-browserify",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "James Halliday",
+     "url": "https://github.com/browserify/path-browserify",
+     "description": "the path module from node core for browsers"
+    },
+    {
+     "name": "path-exists",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/path-exists",
+     "description": "Check if a path exists"
+    },
+    {
+     "name": "path-key",
+     "version": "3.1.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/path-key",
+     "description": "Get the PATH environment variable key cross-platform"
+    },
+    {
+     "name": "path-key",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/path-key",
+     "description": "Get the PATH environment variable key cross-platform"
+    },
+    {
+     "name": "path-to-regexp",
+     "version": "8.4.2",
+     "license": "MIT",
+     "author": null,
+     "url": "https://github.com/pillarjs/path-to-regexp",
+     "description": "Express style path to RegExp utility"
+    },
+    {
+     "name": "picomatch",
+     "version": "2.3.2",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/picomatch",
+     "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions."
+    },
+    {
+     "name": "picomatch",
+     "version": "4.0.7",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/picomatch",
+     "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions."
+    },
+    {
+     "name": "pkce-challenge",
+     "version": "5.0.1",
+     "license": "MIT",
+     "author": "crouchcd",
+     "url": "https://github.com/crouchcd/pkce-challenge",
+     "description": "Generate or verify a Proof Key for Code Exchange (PKCE) challenge pair"
+    },
+    {
+     "name": "pkg-up",
+     "version": "3.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/pkg-up",
+     "description": "Find the closest package.json file"
+    },
+    {
+     "name": "postcss",
+     "version": "8.5.28",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/postcss/postcss",
+     "description": "Tool for transforming styles with JS plugins"
+    },
+    {
+     "name": "postcss-selector-parser",
+     "version": "7.1.6",
+     "license": "MIT",
+     "author": "Maxime Thirouin",
+     "url": "https://github.com/postcss/postcss-selector-parser",
+     "description": "Selector parser with built in methods for working with selector strings."
+    },
+    {
+     "name": "powershell-utils",
+     "version": "0.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/powershell-utils",
+     "description": "Utilities for executing PowerShell commands"
+    },
+    {
+     "name": "powershell-utils",
+     "version": "0.2.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/powershell-utils",
+     "description": "Utilities for executing PowerShell commands"
+    },
+    {
+     "name": "pretty-ms",
+     "version": "9.3.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/pretty-ms",
+     "description": "Convert milliseconds to a human readable string: `1337000000` → `15d 11h 23m 20s`"
+    },
+    {
+     "name": "prompts",
+     "version": "2.4.2",
+     "license": "MIT",
+     "author": "Terkel Gjervig",
+     "url": "https://github.com/terkelg/prompts",
+     "description": "Lightweight, beautiful and user-friendly prompts"
+    },
+    {
+     "name": "proxy-addr",
+     "version": "2.0.8",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/proxy-addr",
+     "description": "Determine address of proxied request"
+    },
+    {
+     "name": "qs",
+     "version": "6.16.0",
+     "license": "BSD-3-Clause",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/qs",
+     "description": "A querystring parser that supports nesting and arrays, with a depth limit"
+    },
+    {
+     "name": "queue-microtask",
+     "version": "1.2.3",
+     "license": "MIT",
+     "author": "Feross Aboukhadijeh",
+     "url": "https://github.com/feross/queue-microtask",
+     "description": "fast, tiny `queueMicrotask` shim for modern engines"
+    },
+    {
+     "name": "range-parser",
+     "version": "1.3.0",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/jshttp/range-parser",
+     "description": "Range header field string parser"
+    },
+    {
+     "name": "raw-body",
+     "version": "3.0.2",
+     "license": "MIT",
+     "author": "Jonathan Ong",
+     "url": "https://github.com/stream-utils/raw-body",
+     "description": "Get and validate the raw body of a readable stream."
+    },
+    {
+     "name": "recast",
+     "version": "0.23.21",
+     "license": "MIT",
+     "author": "Ben Newman",
+     "url": "https://github.com/benjamn/recast",
+     "description": "JavaScript syntax tree transformer, nondestructive pretty-printer, and automatic source map generator"
+    },
+    {
+     "name": "require-from-string",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Vsevolod Strukchinsky",
+     "url": "https://github.com/floatdrop/require-from-string",
+     "description": "Require module from string"
+    },
+    {
+     "name": "resolve-from",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/resolve-from",
+     "description": "Resolve the path of a module like `require.resolve()` but from a given path"
+    },
+    {
+     "name": "restore-cursor",
+     "version": "5.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/restore-cursor",
+     "description": "Gracefully restore the CLI cursor on exit"
+    },
+    {
+     "name": "reusify",
+     "version": "1.1.0",
+     "license": "MIT",
+     "author": "Matteo Collina",
+     "url": "https://github.com/mcollina/reusify",
+     "description": "Reuse objects and functions with style"
+    },
+    {
+     "name": "router",
+     "version": "2.2.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/pillarjs/router",
+     "description": "Simple middleware-style router"
+    },
+    {
+     "name": "run-applescript",
+     "version": "7.1.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/run-applescript",
+     "description": "Run AppleScript and get the result"
+    },
+    {
+     "name": "run-parallel",
+     "version": "1.2.0",
+     "license": "MIT",
+     "author": "Feross Aboukhadijeh",
+     "url": "https://github.com/feross/run-parallel",
+     "description": "Run an array of functions in parallel"
+    },
+    {
+     "name": "safer-buffer",
+     "version": "2.1.2",
+     "license": "MIT",
+     "author": "Nikita Skovoroda",
+     "url": "https://github.com/ChALkeR/safer-buffer",
+     "description": "Modern Buffer API polyfill without footguns"
+    },
+    {
+     "name": "semver",
+     "version": "6.3.1",
+     "license": "ISC",
+     "author": "GitHub Inc.",
+     "url": "https://github.com/npm/node-semver",
+     "description": "The semantic version parser used by npm."
+    },
+    {
+     "name": "send",
+     "version": "1.2.1",
+     "license": "MIT",
+     "author": "TJ Holowaychuk",
+     "url": "https://github.com/pillarjs/send",
+     "description": "Better streaming static file server with Range and conditional-GET support"
+    },
+    {
+     "name": "serve-static",
+     "version": "2.2.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/expressjs/serve-static",
+     "description": "Serve static files"
+    },
+    {
+     "name": "setprototypeof",
+     "version": "1.2.0",
+     "license": "ISC",
+     "author": "Wes Todd",
+     "url": "https://github.com/wesleytodd/setprototypeof",
+     "description": "A small polyfill for Object.setprototypeof"
+    },
+    {
+     "name": "shebang-command",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Kevin Mårtensson",
+     "url": "https://github.com/kevva/shebang-command",
+     "description": "Get the command from a shebang"
+    },
+    {
+     "name": "shebang-regex",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/shebang-regex",
+     "description": "Regular expression for matching a shebang line"
+    },
+    {
+     "name": "side-channel",
+     "version": "1.1.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/side-channel",
+     "description": "Store information about any JS value in a side channel. Uses WeakMap if available."
+    },
+    {
+     "name": "side-channel-list",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/side-channel-list",
+     "description": "Store information about any JS value in a side channel, using a linked list"
+    },
+    {
+     "name": "side-channel-map",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/side-channel-map",
+     "description": "Store information about any JS value in a side channel, using a Map"
+    },
+    {
+     "name": "side-channel-weakmap",
+     "version": "1.0.2",
+     "license": "MIT",
+     "author": "Jordan Harband",
+     "url": "https://github.com/ljharb/side-channel-weakmap",
+     "description": "Store information about any JS value in a side channel. Uses WeakMap if available."
+    },
+    {
+     "name": "signal-exit",
+     "version": "3.0.7",
+     "license": "ISC",
+     "author": "Ben Coe",
+     "url": "https://github.com/tapjs/signal-exit",
+     "description": "when you want to fire an event no matter how a process exits."
+    },
+    {
+     "name": "signal-exit",
+     "version": "4.1.0",
+     "license": "ISC",
+     "author": "Ben Coe",
+     "url": "https://github.com/tapjs/signal-exit",
+     "description": "when you want to fire an event no matter how a process exits."
+    },
+    {
+     "name": "sisteransi",
+     "version": "1.0.5",
+     "license": "MIT",
+     "author": "Terkel Gjervig",
+     "url": "https://github.com/terkelg/sisteransi",
+     "description": "ANSI escape codes for some terminal swag"
+    },
+    {
+     "name": "smart-buffer",
+     "version": "4.2.0",
+     "license": "MIT",
+     "author": "Josh Glazebrook",
+     "url": "https://github.com/JoshGlazebrook/smart-buffer",
+     "description": "smart-buffer is a Buffer wrapper that adds automatic read & write offset tracking, string operations, data insertions, and more."
+    },
+    {
+     "name": "socks",
+     "version": "2.8.10",
+     "license": "MIT",
+     "author": "Josh Glazebrook",
+     "url": "https://github.com/JoshGlazebrook/socks",
+     "description": "Fully featured SOCKS proxy client supporting SOCKSv4, SOCKSv4a, and SOCKSv5. Includes Bind and Associate functionality."
+    },
+    {
+     "name": "source-map",
+     "version": "0.6.1",
+     "license": "BSD-3-Clause",
+     "author": "Nick Fitzgerald",
+     "url": "https://github.com/mozilla/source-map",
+     "description": "Generates and consumes source maps"
+    },
+    {
+     "name": "statuses",
+     "version": "2.0.2",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/statuses",
+     "description": "HTTP status utility"
+    },
+    {
+     "name": "stdin-discarder",
+     "version": "0.2.2",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/stdin-discarder",
+     "description": "Discard stdin input except for Ctrl+C"
+    },
+    {
+     "name": "string-width",
+     "version": "7.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/string-width",
+     "description": "Get the visual width of a string - the number of columns required to display it"
+    },
+    {
+     "name": "stringify-object",
+     "version": "5.0.0",
+     "license": "BSD-2-Clause",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/yeoman/stringify-object",
+     "description": "Stringify an object/array like JSON.stringify just without all the double-quotes"
+    },
+    {
+     "name": "strip-ansi",
+     "version": "6.0.1",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/chalk/strip-ansi",
+     "description": "Strip ANSI escape codes from a string"
+    },
+    {
+     "name": "strip-ansi",
+     "version": "7.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/chalk/strip-ansi",
+     "description": "Strip ANSI escape codes from a string"
+    },
+    {
+     "name": "strip-bom",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/strip-bom",
+     "description": "Strip UTF-8 byte order mark (BOM) from a string"
+    },
+    {
+     "name": "strip-final-newline",
+     "version": "2.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/strip-final-newline",
+     "description": "Strip the final newline character from a string/buffer"
+    },
+    {
+     "name": "strip-final-newline",
+     "version": "4.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/strip-final-newline",
+     "description": "Strip the final newline character from a string or Uint8Array"
+    },
+    {
+     "name": "systeminformation",
+     "version": "5.33.13",
+     "license": "MIT",
+     "author": "Sebastian Hildebrandt",
+     "url": "https://github.com/sebhildebrandt/systeminformation",
+     "description": "Advanced, lightweight system and OS information library"
+    },
+    {
+     "name": "tiny-invariant",
+     "version": "1.3.3",
+     "license": "MIT",
+     "author": "Alex Reardon",
+     "url": "https://github.com/alexreardon/tiny-invariant",
+     "description": "A tiny invariant function"
+    },
+    {
+     "name": "to-regex-range",
+     "version": "5.0.1",
+     "license": "MIT",
+     "author": "Jon Schlinkert",
+     "url": "https://github.com/micromatch/to-regex-range",
+     "description": "Pass two numbers, get a regex-compatible source string for matching ranges. Validated against more than 2.78 million test assertions."
+    },
+    {
+     "name": "toidentifier",
+     "version": "1.0.1",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/component/toidentifier",
+     "description": "Convert a string of words to a JavaScript identifier"
+    },
+    {
+     "name": "ts-morph",
+     "version": "26.0.0",
+     "license": "MIT",
+     "author": "David Sherret",
+     "url": "https://github.com/dsherret/ts-morph",
+     "description": "TypeScript compiler wrapper for static analysis and code manipulation."
+    },
+    {
+     "name": "tsconfig-paths",
+     "version": "4.2.0",
+     "license": "MIT",
+     "author": "Jonas Kello",
+     "url": "https://github.com/dividab/tsconfig-paths",
+     "description": "Load node modules according to tsconfig paths, in run-time or via API."
+    },
+    {
+     "name": "type-is",
+     "version": "2.1.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/type-is",
+     "description": "Infer the content-type of a request."
+    },
+    {
+     "name": "undici",
+     "version": "7.30.0",
+     "license": "MIT",
+     "author": "Daniele Belardi",
+     "url": "https://github.com/nodejs/undici",
+     "description": "An HTTP/1.1 client, written from scratch for Node.js"
+    },
+    {
+     "name": "unicorn-magic",
+     "version": "0.3.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/unicorn-magic",
+     "description": "Some useful utilities I often need"
+    },
+    {
+     "name": "universalify",
+     "version": "2.0.1",
+     "license": "MIT",
+     "author": "Ryan Zimmerman",
+     "url": "https://github.com/RyanZim/universalify",
+     "description": "Make a callback- or promise-based function support both promises and callbacks."
+    },
+    {
+     "name": "unpipe",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/stream-utils/unpipe",
+     "description": "Unpipe a stream from all destinations"
+    },
+    {
+     "name": "update-browserslist-db",
+     "version": "1.3.3",
+     "license": "MIT",
+     "author": "Andrey Sitnik",
+     "url": "https://github.com/browserslist/update-db",
+     "description": "CLI tool to update caniuse-lite to refresh target browsers from Browserslist config"
+    },
+    {
+     "name": "util-deprecate",
+     "version": "1.0.2",
+     "license": "MIT",
+     "author": "Nathan Rajlich",
+     "url": "https://github.com/TooTallNate/util-deprecate",
+     "description": "The Node.js `util.deprecate()` function with browser support"
+    },
+    {
+     "name": "validate-npm-package-name",
+     "version": "7.0.2",
+     "license": "ISC",
+     "author": "GitHub Inc.",
+     "url": "https://github.com/npm/validate-npm-package-name",
+     "description": "Give me a string and I'll tell you if it's a valid npm package name"
+    },
+    {
+     "name": "vary",
+     "version": "1.1.2",
+     "license": "MIT",
+     "author": "Douglas Christopher Wilson",
+     "url": "https://github.com/jshttp/vary",
+     "description": "Manipulate the HTTP Vary header"
+    },
+    {
+     "name": "which",
+     "version": "2.0.2",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/node-which",
+     "description": "Like which(1) unix command. Find the first instance of an executable in the PATH."
+    },
+    {
+     "name": "which",
+     "version": "4.0.0",
+     "license": "ISC",
+     "author": "GitHub Inc.",
+     "url": "https://github.com/npm/node-which",
+     "description": "Like which(1) unix command. Find the first instance of an executable in the PATH."
+    },
+    {
+     "name": "wrappy",
+     "version": "1.0.2",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/npm/wrappy",
+     "description": "Callback wrapping utility"
+    },
+    {
+     "name": "wsl-utils",
+     "version": "1.0.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/wsl-utils",
+     "description": "Utilities for working with Windows Subsystem for Linux (WSL)"
+    },
+    {
+     "name": "yallist",
+     "version": "3.1.1",
+     "license": "ISC",
+     "author": "Isaac Z. Schlueter",
+     "url": "https://github.com/isaacs/yallist",
+     "description": "Yet Another Linked List"
+    },
+    {
+     "name": "yocto-spinner",
+     "version": "1.2.2",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/yocto-spinner",
+     "description": "Tiny terminal spinner"
+    },
+    {
+     "name": "yoctocolors",
+     "version": "2.2.0",
+     "license": "MIT",
+     "author": "Sindre Sorhus",
+     "url": "https://github.com/sindresorhus/yoctocolors",
+     "description": "The smallest and fastest command-line coloring package on the internet"
+    },
+    {
+     "name": "zod",
+     "version": "3.25.76",
+     "license": "MIT",
+     "author": "Colin McDonnell",
+     "url": "https://github.com/colinhacks/zod",
+     "description": "TypeScript-first schema declaration and validation library with static type inference"
+    },
+    {
+     "name": "zod-to-json-schema",
+     "version": "3.25.2",
+     "license": "ISC",
+     "author": "Stefan Terdell",
+     "url": "https://github.com/StefanTerdell/zod-to-json-schema",
+     "description": "Converts Zod schemas to Json Schemas"
+    }
+   ]
+  },
+  {
+   "name": "shiki",
+   "version": "4.4.3",
+   "license": "MIT",
+   "author": "Pine Wu",
+   "url": "https://github.com/shikijs/shiki",
+   "description": "A beautiful Syntax Highlighter.",
+   "deps": [
+    {
+     "name": "@shikijs/core",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Pine Wu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "Core of Shiki"
+    },
+    {
+     "name": "@shikijs/engine-javascript",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Anthony Fu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "Engine for Shiki using JavaScript's native RegExp"
+    },
+    {
+     "name": "@shikijs/engine-oniguruma",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Anthony Fu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "Engine for Shiki using Oniguruma RegExp engine in WebAssembly"
+    },
+    {
+     "name": "@shikijs/primitive",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Anthony Fu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "Tokenizer primitives of Shiki"
+    },
+    {
+     "name": "@shikijs/themes",
+     "version": "4.4.3",
+     "license": "MIT",
+     "author": "Anthony Fu",
+     "url": "https://github.com/shikijs/shiki",
+     "description": "TextMate themes for Shiki in ESM"
+    },
+    {
+     "name": "hast-util-to-html",
+     "version": "9.0.5",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/syntax-tree/hast-util-to-html",
+     "description": "hast utility to serialize to HTML"
+    },
+    {
+     "name": "html-void-elements",
+     "version": "3.0.0",
+     "license": "MIT",
+     "author": "Titus Wormer",
+     "url": "https://github.com/wooorm/html-void-elements",
+     "description": "List of HTML void tag names"
+    },
+    {
+     "name": "oniguruma-parser",
+     "version": "0.12.2",
+     "license": "MIT",
+     "author": "Steven Levithan",
+     "url": "https://github.com/slevithan/oniguruma-parser",
+     "description": "Parse, validate, traverse, transform, and optimize Oniguruma regular expressions"
+    },
+    {
+     "name": "oniguruma-to-es",
+     "version": "4.3.6",
+     "license": "MIT",
+     "author": "Steven Levithan",
+     "url": "https://github.com/slevithan/oniguruma-to-es",
+     "description": "Convert Oniguruma patterns to native JavaScript RegExp"
+    },
+    {
+     "name": "regex",
+     "version": "6.1.0",
+     "license": "MIT",
+     "author": "Steven Levithan",
+     "url": "https://github.com/slevithan/regex",
+     "description": "Regex template tag with extended syntax, context-aware interpolation, and always-on best practices"
+    },
+    {
+     "name": "regex-recursion",
+     "version": "6.0.2",
+     "license": "MIT",
+     "author": "Steven Levithan",
+     "url": "https://github.com/slevithan/regex-recursion",
+     "description": "Recursive matching plugin for Regex+"
+    },
+    {
+     "name": "regex-utilities",
+     "version": "2.3.0",
+     "license": "MIT",
+     "author": "Steven Levithan",
+     "url": "https://github.com/slevithan/regex-utilities",
+     "description": "Tiny helpers for processing regex syntax"
+    }
+   ]
+  },
+  {
+   "name": "tailwind-merge",
+   "version": "3.7.0",
+   "license": "MIT",
+   "author": "Dany Castillo",
+   "url": "https://github.com/dcastil/tailwind-merge",
+   "description": "Merge Tailwind CSS classes without style conflicts",
+   "deps": []
+  },
+  {
+   "name": "tw-animate-css",
+   "version": "1.4.0",
+   "license": "MIT",
+   "author": "Luca Bosin",
+   "url": "https://github.com/Wombosvideo/tw-animate-css",
+   "description": "TailwindCSS v4.0 compatible replacement for `tailwindcss-animate`.",
+   "deps": []
+  },
+  {
+   "name": "yaml",
+   "version": "2.9.1",
+   "license": "ISC",
+   "author": "Eemeli Aro",
+   "url": "https://github.com/eemeli/yaml",
+   "description": "JavaScript parser and stringifier for YAML",
+   "deps": []
+  }
+ ]
+}
