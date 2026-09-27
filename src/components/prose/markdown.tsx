@@ -8,6 +8,7 @@ import { Fragment, jsx, jsxs } from "react/jsx-runtime";
 import { Callout } from "@/components/prose/callout";
 import { CodeBlock } from "@/components/prose/code-block";
 import { CodeTabs } from "@/components/prose/tabs";
+import { ZoomableImage } from "@/components/prose/zoomable-image";
 import { CALLOUTS, processMarkdown, type CalloutKind, type Processed } from "@/lib/content/markdown";
 import type { PageEntry, Snapshot } from "@/lib/content/types";
 import { bodyOf } from "@/lib/sync/store";
@@ -65,10 +66,9 @@ const components = {
     if (href.startsWith("/") && !href.startsWith("//")) return <Link href={href}>{children}</Link>;
     return <a href={href} {...rest}>{children}</a>;
   },
-  img: ({ node, alt = "", ...rest }: ComponentProps<"img"> & { node?: Element }) => {
+  img: ({ node, ...rest }: ComponentProps<"img"> & { node?: Element }) => {
     void node;
-    // eslint-disable-next-line @next/next/no-img-element -- documentation images come from the content repository and keep their own size
-    return <img alt={alt} {...rest} />;
+    return <ZoomableImage {...rest} />;
   },
 };
 
