@@ -1,12 +1,12 @@
 import { z } from "zod";
 
 import { getViewer } from "@/lib/auth";
-import { env, parseEnv, readConfigFile, writeConfigFile } from "@/lib/env";
+import { env, oidcConfigured, parseEnv, readConfigFile, writeConfigFile } from "@/lib/env";
 import { probeRepo, setupSchema, toConfig, type SetupPayload } from "@/lib/setup";
 import { requestSync } from "@/lib/sync/service";
 
 /** Settings that an environment variable pins: the config file cannot change them, so the admin page says so. */
-const MANAGED = ["REPO_URL", "REPO_BRANCH", "REPO_SUBFOLDER", "REPO_TOKEN", "REPO_TOKEN_USER", "REPO_DEPLOY_KEY", "SYNC_INTERVAL_MINUTES", "SYNC_SECRET", "NEXT_PUBLIC_APP_URL", "TRUST_PROXY", "GITHUB_CLIENT_ID", "GITHUB_CLIENT_SECRET", "ADMIN_GITHUB_USERS"];
+const MANAGED = ["REPO_URL", "REPO_BRANCH", "REPO_SUBFOLDER", "REPO_TOKEN", "REPO_TOKEN_USER", "REPO_DEPLOY_KEY", "SYNC_INTERVAL_MINUTES", "SYNC_SECRET", "NEXT_PUBLIC_APP_URL", "TRUST_PROXY", "GITHUB_CLIENT_ID", "GITHUB_CLIENT_SECRET", "ADMIN_GITHUB_USERS", "OIDC_ISSUER", "OIDC_CLIENT_ID", "OIDC_CLIENT_SECRET", "REQUIRE_LOGIN", "ADMIN_USERS", "ADMIN_GROUPS"];
 
 export interface SettingsForm {
   repoUrl: string; branch: string; subfolder: string; auth: "none" | "token" | "ssh"; tokenUser: string;
@@ -41,9 +41,10 @@ export async function checkSettingsRequest(raw: unknown): Promise<SettingsCheck>
   if (repo.auth === "ssh" && !repo.deployKey) repo.deployKey = env.REPO_DEPLOY_KEY;
   if (sync.webhook && !sync.webhookSecret) sync.webhookSecret = env.SYNC_SECRET;
   if (!github.clientSecret && github.clientId) github.clientSecret = env.GITHUB_CLIENT_SECRET;
-  // Without GitHub nobody could sign in to reach this page again.
-  if (!github.clientId || !github.clientSecret) return { ok: false, status: 400, message: "Keep GitHub sign in configured. Without it nobody could open the admin area again." };
-  if (!github.admins?.trim()) return { ok: false, status: 400, message: "Name at least one administrator." };
+  // Without a way to sign in nobody could reach this page again. An OpenID Connect provider set in the environment counts.
+  const hasGithub = Boolean(github.clientId && github.clientSecret);
+  if (!hasGithub && !oidcConfigured()) return { ok: false, status: 400, message: "Keep sign in configured. Without it nobody could open the admin area again." };
+  if (hasGithub && !github.admins?.trim() && !env.ADMIN_USERS && !env.ADMIN_GROUPS) return { ok: false, status: 400, message: "Name at least one administrator." };
   if (repo.auth === "token" && !repo.token) return { ok: false, status: 400, message: "Enter an access token, or choose no authentication." };
   if (repo.auth === "ssh" && !repo.deployKey) return { ok: false, status: 400, message: "Paste the private deploy key, or choose another authentication." };
   return { ok: true, payload };

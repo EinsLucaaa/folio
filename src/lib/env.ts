@@ -34,8 +34,36 @@ export const envSchema = z.object({
   BETTER_AUTH_SECRET: z.string().min(32).optional(),
   GITHUB_CLIENT_ID: optionalText,
   GITHUB_CLIENT_SECRET: optionalText,
-  /** Comma-separated GitHub logins or numeric ids that may open /admin. */
+  /** Comma-separated GitHub logins or numeric ids that may open /admin. Kept for GitHub sign in; ADMIN_USERS covers every provider. */
   ADMIN_GITHUB_USERS: z.string().default(""),
+  // Sign in with any OpenID Connect or OAuth 2.0 provider, for example Tano ID, Keycloak, Authentik or Google.
+  /** Address of the provider. Folio reads `<issuer>/.well-known/openid-configuration`. */
+  OIDC_ISSUER: z.url().optional(),
+  OIDC_CLIENT_ID: optionalText,
+  OIDC_CLIENT_SECRET: optionalText,
+  /** Text of the sign-in button, for example "Tano ID". */
+  OIDC_NAME: z.string().min(1).max(40).default("Single sign-on"),
+  OIDC_SCOPES: z.string().min(1).default("openid profile email"),
+  OIDC_PKCE: z.stringbool().default(true),
+  /** For plain OAuth 2.0 providers without discovery: set all three. They override what discovery reports. */
+  OIDC_AUTHORIZATION_URL: z.url().optional(),
+  OIDC_TOKEN_URL: z.url().optional(),
+  OIDC_USERINFO_URL: z.url().optional(),
+  /** Claims Folio reads. The defaults fit Tano ID, Keycloak and most others. */
+  OIDC_LOGIN_CLAIM: z.string().min(1).default("preferred_username"),
+  OIDC_GROUPS_CLAIM: z.string().min(1).default("groups"),
+  // Who may do what, whichever provider they came from. Names are logins, emails or ids; comparisons ignore case.
+  /** Everyone must sign in to read anything. Use it for internal docs. */
+  REQUIRE_LOGIN: z.stringbool().default(false),
+  /** Hours until Folio asks the provider again. Roles and groups are read at sign in, so this is also how long a change takes to apply. */
+  SESSION_HOURS: z.coerce.number().int().min(1).max(720).default(12),
+  /** With REQUIRE_LOGIN: only these may read. All three empty means every user who can sign in. */
+  ALLOWED_USERS: z.string().default(""),
+  ALLOWED_EMAIL_DOMAINS: z.string().default(""),
+  ALLOWED_GROUPS: z.string().default(""),
+  /** May open /admin (and always read). Replaces ADMIN_GITHUB_USERS for new setups. */
+  ADMIN_USERS: z.string().default(""),
+  ADMIN_GROUPS: z.string().default(""),
 });
 
 export type Env = z.infer<typeof envSchema>;
@@ -111,7 +139,15 @@ export const env: Env = new Proxy({} as Env, {
   getOwnPropertyDescriptor: (_target, property) => ({ enumerable: true, configurable: true, value: current()[property as keyof Env] }),
 });
 
-/** Sign in is optional and only protects /admin. Without GitHub credentials there is no admin area. */
-export const authEnabled = (): boolean => Boolean(env.BETTER_AUTH_SECRET && env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET);
+export const githubConfigured = (): boolean => Boolean(env.GITHUB_CLIENT_ID && env.GITHUB_CLIENT_SECRET);
+
+/** An OpenID Connect provider (discovery) or a plain OAuth 2.0 provider (all three endpoints). */
+export const oidcConfigured = (): boolean => Boolean(env.OIDC_CLIENT_ID && env.OIDC_CLIENT_SECRET && (env.OIDC_ISSUER || (env.OIDC_AUTHORIZATION_URL && env.OIDC_TOKEN_URL && env.OIDC_USERINFO_URL)));
+
+/** Sign in is optional. It guards /admin and, with REQUIRE_LOGIN, the whole site. Without a provider there is no admin area. */
+export const authEnabled = (): boolean => Boolean(env.BETTER_AUTH_SECRET && (githubConfigured() || oidcConfigured()));
+
+/** The site is private and sign in works. If REQUIRE_LOGIN is set but sign in is not, the proxy refuses to serve instead of opening up. */
+export const siteIsPrivate = (): boolean => env.REQUIRE_LOGIN;
 
 export const isProduction = (): boolean => env.NODE_ENV === "production";

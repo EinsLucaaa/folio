@@ -141,6 +141,24 @@ For an instant update, add a webhook: GitHub payload URL `https://docs.example.c
 | `/licenses` | Open source licenses |
 | `/admin`, `/setup` | Admin area and setup wizard |
 
+## Private docs
+
+Folio can sit behind any OpenID Connect provider, for example [Tano ID](https://id.tanomc.net), Keycloak, Authentik or Google. Register Folio there with the redirect URI `<NEXT_PUBLIC_APP_URL>/api/auth/callback/oidc`, then set:
+
+```env
+NEXT_PUBLIC_APP_URL=https://docs.example.com
+BETTER_AUTH_SECRET=<openssl rand -base64 32>
+OIDC_ISSUER=https://id.example.com
+OIDC_CLIENT_ID=folio
+OIDC_CLIENT_SECRET=...
+OIDC_NAME=Tano ID
+REQUIRE_LOGIN=true
+ALLOWED_GROUPS=staff
+ADMIN_GROUPS=admin
+```
+
+With `REQUIRE_LOGIN` every page, file and API route needs a session, except `/sign-in`, `/api/health` and the sync webhook. Accounts the allow lists reject land on `/forbidden`. Groups come from the `groups` claim of the ID token (`OIDC_GROUPS_CLAIM`), read at sign in, so a role change applies after `SESSION_HOURS`. Without an ID token Folio asks the userinfo endpoint. Providers without discovery work with `OIDC_AUTHORIZATION_URL`, `OIDC_TOKEN_URL` and `OIDC_USERINFO_URL`. If `REQUIRE_LOGIN` is on and no provider works, Folio answers 503 instead of opening up.
+
 ## Configuration
 
 | Variable | Default | Description |
@@ -153,6 +171,10 @@ For an instant update, add a webhook: GitHub payload URL `https://docs.example.c
 | `ALLOW_PRIVATE_HOSTS` | `false` | Allow a Git server on a private network |
 | `BETTER_AUTH_SECRET`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | unset | Sign in with GitHub for `/admin` |
 | `ADMIN_GITHUB_USERS` | empty | GitHub logins or ids allowed in `/admin` |
+| `OIDC_ISSUER`, `OIDC_CLIENT_ID`, `OIDC_CLIENT_SECRET` | unset | Sign in with any OpenID Connect provider, see [Private docs](#private-docs) |
+| `REQUIRE_LOGIN` | `false` | Everyone must sign in to read |
+| `ALLOWED_GROUPS`, `ALLOWED_EMAIL_DOMAINS`, `ALLOWED_USERS` | empty | Who may read a private site. All empty: every user of the provider |
+| `ADMIN_GROUPS`, `ADMIN_USERS` | empty | Who may open `/admin` |
 | `SETUP_TOKEN` | generated | The setup code |
 
 All settings are in `.env.example` and in the docs.
